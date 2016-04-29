@@ -20,7 +20,7 @@ Eclipse NEON  [Download](http://www.eclipse.org/downloads/packages/eclipse-ide-c
 
 `ssh-add ~/.ssh/your_private_key > /dev/null 2>&1`
 
-`rsync -rtvu path_to_local_directory username@remote_address:path_to_remote_directory $@`
+`rsync -rtvu path_to_local_dir username@remote_address:path_to_remote_dir $@`
 
 2. Run the script when you want to synchronize
 
