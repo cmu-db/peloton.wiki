@@ -14,13 +14,13 @@ Eclipse NEON  [Download](http://www.eclipse.org/downloads/packages/eclipse-ide-c
 # Synchronize Code
 1. Modify and save following shell script:
 
-    `#!/bin/sh`
+`#!/bin/sh`
 
-    `eval "$(ssh-agent -s)" > /dev/null 2>&1`
+`eval "$(ssh-agent -s)" > /dev/null 2>&1`
 
-    `ssh-add ~/.ssh/your_private_key > /dev/null 2>&1`
+`ssh-add ~/.ssh/your_private_key > /dev/null 2>&1`
 
-    `rsync -rtvu path_to_local_directory username@remote_address:path_to_remote_directory $@`
+`rsync -rtvu path_to_local_directory username@remote_address:path_to_remote_directory $@`
 
 2. Run the script when you want to synchronize
 
