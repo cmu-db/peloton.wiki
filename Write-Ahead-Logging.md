@@ -8,7 +8,7 @@
 
 # Logging Module Design
 
-<img width="600" alt="screen shot 2016-05-05 at 10 27 25 pm" src="https://cloud.githubusercontent.com/assets/5545640/15062746/2769a8a6-1311-11e6-8947-f5c3c1e3f3b4.png">
+<img width="700" alt="screen shot 2016-05-06 at 12 30 40 am" src="https://cloud.githubusercontent.com/assets/5545640/15064410/f2f4eda4-1321-11e6-95ce-4b6e383d89d4.png">
 
 
 Logging manager controls all backend loggers and frontend loggers. It provides interfaces to query and manage these loggers. During Peloton startup, logging manager reads configuration file for log settings. Such as which logging protocol should be used.
