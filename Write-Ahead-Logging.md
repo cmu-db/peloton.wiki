@@ -1,13 +1,15 @@
-# Target
+# Accomplished Goals
 
-+ Separate checkpoint is not required for recovery.
-+ Lightweight logging for insert, update. Lower logging overhead when execute transactions.
-+ When recovery, only redo the log item with "committing" status. Other consistent items are discarded.
-+ Minimize log file size.
++ Multi-thread logging and recovery for concurrent txns
++ Single-thread checkpoint creation and recovery
++ Lightweight logging during transaction execution, only log committing txns
++ Cooperate log recovery and checkpoint recovery 
++ Truncate/minimize log files by checkpoint
 
 # Logging Module Design
 
-![Logging dataflow](https://github.com/cmu-db/peloton/wiki/images/logging_dataflow.png)
+<img width="600" alt="screen shot 2016-05-05 at 10 27 25 pm" src="https://cloud.githubusercontent.com/assets/5545640/15062746/2769a8a6-1311-11e6-8947-f5c3c1e3f3b4.png">
+
 
 Logging manager controls all backend loggers and frontend loggers. It provides interfaces to query and manage these loggers. During Peloton startup, logging manager reads configuration file for log settings. Such as which logging protocol should be used.
 
@@ -17,7 +19,7 @@ The frontend logger is a global singleton instance. Logging manager ensures all 
 
 ## Logging Module workflow and important interfaces
 
-![Logging interfaces](https://github.com/cmu-db/peloton/wiki/images/logging_callmap.png)
+<img width="940" alt="screen shot 2016-05-05 at 8 30 17 pm" src="https://cloud.githubusercontent.com/assets/5545640/15061183/3d0a1206-1300-11e6-8248-a8530ed91f42.png">
 
 ## Logging State Diagram
 
