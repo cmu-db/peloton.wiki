@@ -63,7 +63,6 @@ Before building `peloton`, make sure that you have installed all its software de
 >```
 
 4. Update paths in `.zshrc` or `.bashrc` or your favorite shell's startup file :
-
 >```
 >export PATH=/usr/local/peloton/bin:$PATH
 >export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
