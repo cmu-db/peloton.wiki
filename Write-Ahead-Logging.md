@@ -1,4 +1,5 @@
-# Accomplished Goals
+# Write Ahead Logging
+## Accomplished Goals
 
 + Multi-thread logging and recovery for concurrent txns
 + Single-thread checkpoint creation and recovery
@@ -6,7 +7,7 @@
 + Cooperate log recovery and checkpoint recovery 
 + Truncate/minimize log files by checkpoint
 
-# Logging Module Design
+## Logging Module Design
 
 <img width="700" alt="screen shot 2016-05-06 at 12 30 40 am" src="https://cloud.githubusercontent.com/assets/5545640/15064410/f2f4eda4-1321-11e6-95ce-4b6e383d89d4.png">
 
@@ -17,9 +18,12 @@ The backend loggers are thread-local instances. It is responsible of collecting 
 
 The frontend logger is a global singleton instance. Logging manager ensures all newly created backend loggers are linked to the frontend loggers. Then the frontend logger continuously collects logs from all registered backend loggers and flush log records to log file or other persistent store.
 
-## Logging Module workflow and important interfaces
+## Logging Module Workflow and Important Interfaces
 
 <img width="940" alt="screen shot 2016-05-05 at 8 30 17 pm" src="https://cloud.githubusercontent.com/assets/5545640/15061183/3d0a1206-1300-11e6-8248-a8530ed91f42.png">
+
+## Recovery Protocol  
+TODO describe recovery process here 
 
 ## Logging State Diagram
 
@@ -32,7 +36,7 @@ The frontend logger is a global singleton instance. Logging manager ensures all 
 
 ![Logging states](https://github.com/cmu-db/peloton/wiki/images/logging_sm.png)
 
-# Peloton Logging Protocol Specific
+# Write Behind Logging 
 
 ## No tuple data in the log file
 
