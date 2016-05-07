@@ -23,7 +23,11 @@ The frontend logger is a global singleton instance. Logging manager ensures all 
 <img width="940" alt="screen shot 2016-05-05 at 8 30 17 pm" src="https://cloud.githubusercontent.com/assets/5545640/15061183/3d0a1206-1300-11e6-8248-a8530ed91f42.png">
 
 ## Recovery Protocol  
-TODO describe recovery process here 
+Recover Checkpoint 
+Find min PCID of logs
+Recover transactions in log between Checkpoint id and persistent commit id
+Rebuild Indexes
+ 
 
 ## Logging State Diagram
 
