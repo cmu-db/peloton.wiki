@@ -59,6 +59,7 @@ Example:
 A not null constraint can be dropped. Afterwards null values are accepted in this column.
 Example:
 > CREATE TABLE t1 ( id INTERGER, name VARCHAR(20) NOT NULL);
+
 > ALTER TABLE t1 ALTER COLUMN name DROP NOT NULL;
 
 
