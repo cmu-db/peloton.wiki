@@ -27,7 +27,7 @@ Example:
 
 <code>FOREIGN KEY</code>
 
-Foreign key constraint is implemented in Peloton and on deletion, modes of **NO ACTION**, **SET NULL** and **CASCADE** are supported.
+Foreign key constraint is implemented in Peloton. On delete/update, modes of **NO ACTION**, **RESTRICT**, **SET NULL** and **CASCADE** are supported.
 Example:
 > CREATE TABLE department (did INTEGER PRIMARY KEY, name VARCHAR(20));
 
