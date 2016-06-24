@@ -13,7 +13,7 @@
 
        [Virtualbox Download](https://www.virtualbox.org/wiki/Downloads)  
        [Vagrant Download](https://www.vagrantup.com/downloads.html)  
-       [Vagrant OSX Tutorial](http://coolestguidesontheplanet.com/getting-started-vagrant-os-osx-10-9-mavericks)   
+       [Getting Started with Vagrant on OSX Yosemite](http://coolestguidesontheplanet.com/getting-started-vagrant-os-osx-10-9-mavericks)   
        [Vagrant Windows Tutorial](http://www.sitepoint.com/getting-started-vagrant-windows/)
 
 2. Copy over the Peloton Vagrant file to the location where you would like to setup Vagrant.
