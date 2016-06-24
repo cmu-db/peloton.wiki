@@ -8,6 +8,7 @@
 ### Development
 * [Environment](https://github.com/cmu-db/peloton/wiki/Environment)
 * [Testing] (https://github.com/cmu-db/peloton/wiki/Testing)
+* [Developer Build](https://github.com/cmu-db/peloton/wiki/Debug-Logging)
 * [OLTP Benchmark] (https://github.com/cmu-db/peloton/wiki/OLTPBenchmark)
 * [Adding Test Cases] (https://github.com/cmu-db/peloton/wiki/Test-Cases)
 * [Formatting] (https://github.com/cmu-db/peloton/wiki/Formatting)
@@ -17,7 +18,6 @@
 ### Development Tools
 * [Eclipse](https://github.com/cmu-db/peloton/wiki/Eclipse)
 * [OSX Development](https://github.com/cmu-db/peloton/wiki/Develop-and-Debug-with-Eclipse-on-OSX)
-* [Debug Logging](https://github.com/cmu-db/peloton/wiki/Debug-Logging)
 * [GDB] (https://github.com/cmu-db/peloton/wiki/GDB)
 * [Valgrind] (https://github.com/cmu-db/peloton/wiki/Valgrind)
 * [Perf] (https://github.com/cmu-db/peloton/wiki/Perf)
