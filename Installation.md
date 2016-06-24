@@ -45,7 +45,7 @@ In case you wish to [reload](https://docs.vagrantup.com/v2/cli/reload.html) the 
 
 Before building `peloton`, make sure that you have installed all its software dependencies by following the instructions given above in `Ubuntu Quick Setup` or `OSX/Windows Quick Setup` depending on your machine. 
 
-1. Enter the `build` directory (let's refer to it as $(BUILD_DIR)) and run configure
+1. Enter the `build` directory and run `cmake`
 >```
 >mkdir -p build
 >cd build
