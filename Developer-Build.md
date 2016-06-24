@@ -18,7 +18,7 @@ make -j4 CPPFLAGS="-DLOG_LEVEL=LOG_LEVEL_TRACE"
 
 **LOG_LEVEL_TRACE** 	All log messages are printed. Note that this will significantly reduce the performance of the engine at runtime.  
 **LOG_LEVEL_DEBUG** 	Only debug messages are printed.  
-**LOG_LEVEL_INFO** 	Only info messages are printed. _This is the default debugging setting_ (i.e. with `--enable-debug`).  
+**LOG_LEVEL_INFO** 	Only info messages are printed. _This is the default log verbosity setting_.  
 **LOG_LEVEL_WARN** 	Only warning messages are printed.  
-**LOG_LEVEL_ERROR** 	Only fatal error messages are printed. _This is the default setting._  
+**LOG_LEVEL_ERROR** 	Only fatal error messages are printed. 
 **LOG_LEVEL_DISABLE** 	All output messages from the engine are suppressed.  
