@@ -11,6 +11,7 @@
 * [OLTP Benchmark] (https://github.com/cmu-db/peloton/wiki/OLTPBenchmark)
 * [Adding Test Cases] (https://github.com/cmu-db/peloton/wiki/Test-Cases)
 * [Formatting] (https://github.com/cmu-db/peloton/wiki/Formatting)
+* [Git Guide] (https://github.com/cmu-db/peloton/wiki/Git-survival-guide)
 * [Remote Access] (https://github.com/cmu-db/peloton/wiki/Remote-Access)
 
 ### Development Tools
