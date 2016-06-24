@@ -45,26 +45,22 @@ In case you wish to [reload](https://docs.vagrantup.com/v2/cli/reload.html) the 
 
 Before building `peloton`, make sure that you have installed all its software dependencies by following the instructions given above in `Ubuntu Quick Setup` or `OSX/Windows Quick Setup` depending on your machine. 
 
-1. Run bootstrap 
->```  
->./bootstrap  
+1. Enter the `build` directory and run configure
 >```
-
-2. Enter the build directory and run configure
->```
+>mkdir -p build
 >cd build
->../configure  
+>cmake -DCMAKE_BUILD_TYPE=Release ..  
 >```
 
 3. Build and install Peloton
 >```
->make
->sudo make install
+>make -j4
+>make install
 >```
 
-4. Update paths in `.zshrc` or `.bashrc` or your favorite shell's startup file :
+4. Update paths in `.bashrc` or `.zshrc` or your favorite shell's startup file :
 >```
->export PATH=/usr/local/bin:$PATH
->export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+>export PATH=$(BUILD_DIR)/bin:$PATH
+>export LD_LIBRARY_PATH=$(BUILD_DIR)/lib:$LD_LIBRARY_PATH
 >```
 
