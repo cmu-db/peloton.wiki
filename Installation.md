@@ -1,8 +1,8 @@
 ## Ubuntu Quick Setup
 
-1. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/scripts/installation/packages.sh) using this script.
+1. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/script/installation/packages.sh) using this script.
 >```
->sudo sh ./scripts/installation/packages.sh
+>sudo sh ./script/installation/packages.sh
 >```
 
 2. Now, go to the [Build Peloton](https://github.com/cmu-db/peloton/wiki/Installation#build-peloton) step.
