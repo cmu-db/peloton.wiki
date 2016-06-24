@@ -8,7 +8,7 @@
 ### Development
 * [Environment](https://github.com/cmu-db/peloton/wiki/Environment)
 * [Testing] (https://github.com/cmu-db/peloton/wiki/Testing)
-* [Developer Build](https://github.com/cmu-db/peloton/wiki/Debug-Logging)
+* [Developer Build](https://github.com/cmu-db/peloton/wiki/Developer-Build)
 * [OLTP Benchmark] (https://github.com/cmu-db/peloton/wiki/OLTPBenchmark)
 * [Adding Test Cases] (https://github.com/cmu-db/peloton/wiki/Test-Cases)
 * [Formatting] (https://github.com/cmu-db/peloton/wiki/Formatting)
