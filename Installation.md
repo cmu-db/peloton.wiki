@@ -45,7 +45,8 @@ In case you wish to [reload](https://docs.vagrantup.com/v2/cli/reload.html) the 
 
 Before building `peloton`, make sure that you have installed all its software dependencies by following the instructions given above in `Ubuntu Quick Setup` or `OSX/Windows Quick Setup` depending on your machine. 
 
-1. Enter the `build` directory and run `cmake`
+Enter the `build` directory and run `cmake`
+
 >```
 >mkdir -p build
 >cd build
@@ -55,7 +56,7 @@ Before building `peloton`, make sure that you have installed all its software de
 If your system reports error then please try the following alternative instead (it is caused by code coverage not being supported under release mode):
 
 >```
->cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALL=False .. 
+>cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALL=False ..
 >```
 
 For building a debug mode binary, please run the following command:
@@ -64,13 +65,15 @@ For building a debug mode binary, please run the following command:
 >cmake -DCMAKE_BUILD_TYPE=Debug .. 
 >```
 
-3. Build and install Peloton
+Build and install Peloton
+
 >```
 >make -j4
 >make install
 >```
 
-4. Update paths in `.bashrc` or `.zshrc` or your favorite shell's startup file :
+Update paths in `.bashrc` or `.zshrc` or your favorite shell's startup file :
+
 >```
 >export PATH=$(BUILD_DIR)/bin:$PATH
 >export LD_LIBRARY_PATH=$(BUILD_DIR)/lib:$LD_LIBRARY_PATH
