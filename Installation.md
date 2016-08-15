@@ -56,13 +56,13 @@ If your system reports error then please try the following alternative instead (
 
 >```
 >cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALL=False .. 
->````
+>```
 
 For building a debug mode binary, please run the following command:
 
 >```
 >cmake -DCMAKE_BUILD_TYPE=Debug .. 
->````
+>```
 
 3. Build and install Peloton
 >```
