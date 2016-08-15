@@ -52,6 +52,18 @@ Before building `peloton`, make sure that you have installed all its software de
 >cmake -DCMAKE_BUILD_TYPE=Release ..  
 >```
 
+If your system reports error then please try the following alternative instead (it is caused by code coverage not being supported under release mode):
+
+>```
+>cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALL=False .. 
+>````
+
+For building a debug mode binary, please run the following command:
+
+>```
+>cmake -DCMAKE_BUILD_TYPE=Debug .. 
+>````
+
 3. Build and install Peloton
 >```
 >make -j4
