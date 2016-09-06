@@ -1,59 +1,67 @@
 # Introduction
 
-Pelonton's interactive terminal allows you to interactively enter, edit, and execute SQL commands. It is very similar to the `psql` program in Postgres. 
+Peloton's interactive terminal allows you to interactively enter, edit, and execute SQL commands. It is very similar to the `psql` program in Postgres. 
 
-## Helper shell script    
+# Start Peloton
 
-Here is a [shell script](https://github.com/cmu-db/peloton/blob/master/scripts/oltpbenchmark/bootstrap_peloton.sh) that you can use to bootstrap peloton.
-
-Now, we describe in detail the steps present in that shell script that you should follow to get access to a `psql` terminal :
-
-## Create a data directory (if needed)
+Launch the peloton binary (which should be accessible on your PATH)    
+```
+peloton
+```
+You could also launch Peloton on a custom port as follows
 
 ```
-cd build
-initdb ./data
+peloton -port 57721
 ```
 
-We use `initdb` to create a new database cluster which is a collection of databases that are managed by a single Peloton server instance. Here, `./data` is the location of the data directory for this new database cluster. All the tables and indices in any database that is part of this cluster will be stored in this directory.
+# Access using PSQL
 
-## Start the Peloton server
+PSQL is the standard PostgreSQL client. Peloton has been tested to work with psql version 9.5.4.
 
-    pg_ctl -D ./data start
+To connect PSQL to Peloton as the user "postgres", run
 
-`pg_ctl` is a program that can be used to start, stop, and control a Peloton server. It is installed along with Peloton, by default in `usr/local/peloton/bin`. Here, we use it to start the server. 
+```
+psql "sslmode=disable" -U postgres
+```
 
-## Create a default user
+If Peloton is running on non-default host or port, run
 
-    createuser -s -r postgres
+```
+psql "sslmode=disable" -U postgres -h <peloton_host> -p <peloton_port>
+```
 
-We need to create a default user using `createuser` utility. This can be used to add more users as well. We can also create a new database `foo` like this.
+The latest versions of PSQL clients use SSL encryption to communicate with Postgres servers. It is necessary to disable this feature as Peloton doesn't support SSL-encypted communication yet.
 
-    createdb foo
+Once PSQL connects successfully you will observe this familiar SQL client interface.
 
-## Connect to the server
+``` 
+psql (9.5devel)
+Type "help" for help.
 
-    psql postgres
-    help
 
-Finally, we can connect to the Peloton server using the `psql` terminal utility. Here, we connect to the `postgres` database. We can also connect to any other database in the cluster by altering this command. To get a list of `psql` shortcuts, just type `help` and then press enter.
+postgres=# create table foo(id integer, year integer);
+create table foo(id integer, year integer) 0
 
-## Stop the server
+postgres=# insert into foo values(5, 400);
+insert into foo values(5, 400) 1
 
-    pg_ctl -D ./data stop
+postgres=# select * from foo;
+ id | year 
+----+------
+  5 |  400
+(1 row)
+```
 
- Now, we can use `pg_ctl` to stop the server. 
-
-## Load in a SQL script and run it is psql
+# Load in a SQL script and run it is psql
 
 ```
 psql (9.5devel)
 Type "help" for help.
 
-parallels=# \i ../scripts/testing/join/nested_loop_join.sql 
+postgres=# \i ../scripts/testing/join/nested_loop_join.sql 
 ```
 
-## More info on the terminal
+# More info on the terminal
 
 [PSQL manual](http://www.postgresql.org/docs/9.5/static/app-psql.html)  
 [PSQL common usage](http://postgresguide.com/utilities/psql.html)
