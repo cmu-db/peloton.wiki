@@ -9,6 +9,8 @@ each physical version contains
 five meta-data fields in its header for coordinating
 the execution of concurrent transactions, as shown in the figure below.
 
+![(Version Header)](images/version_header.png)
+
 The `txn-id` field is the version's write lock. Every tuple has
 this field set to zero when Peloton creates it. If a transaction
 `T` with identifier `T_id` wants to update a tuple `A`, then Peloton
