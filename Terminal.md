@@ -11,7 +11,7 @@ peloton
 You could also launch Peloton on a custom port as follows
 
 ```
-peloton -port 57721
+peloton -port 5432
 ```
 
 # Access using PSQL
