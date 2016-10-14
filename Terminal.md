@@ -52,7 +52,7 @@ postgres=# select * from foo;
 (1 row)
 ```
 
-# Load in a SQL script and run it is psql
+# Load in a SQL script and run it using psql
 
 ```
 psql (9.5devel)
