@@ -1,3 +1,10 @@
+## Supported Platforms
+
+Peloton is known to work on the following platforms. Please note that it will not compile on 32-bit systems.
+
+* Ubuntu Linux 14.04+ (64-bit)
+* <s>Mac OS X 10.9+ (64-bit)</s>
+
 ## Ubuntu Quick Setup
 
 1. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/script/installation/packages.sh) using this script.
