@@ -29,7 +29,7 @@ Suppose you want the Callgrind graph for a feature you implemented but the graph
 First Launch Valgrind and turn off instrumentation at start
 
 
-       valgrind --tool=callgrind --trace-children=yes --instr-atstart=no peloton -port 54321
+    valgrind --tool=callgrind --trace-children=yes --instr-atstart=no peloton -port 54321
 
 When you want to start instrumentation, execute the following command on another shell window
 
