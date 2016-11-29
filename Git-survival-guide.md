@@ -22,7 +22,7 @@ Stash is very useful. For example, your will use it before/after (push/pop) merg
 * view content of your stash: git stash show -p `stash@\{0\}`
 
 ### Rebase or how to screw the history
-**Never** rebase commits that were pushed remotely. Rebase can be used to improve your current patch set, or to fast-forward-merge after a fetch.
+**Never** rebase commits that were pushed remotely. Rebase can be used to improve your current patch set, or to fast-forward-merge after a fetch. For better software engineering we **never** directly merge the upstream master when doing local development. When accepting a PR, we expect you to fetch the upstream master to your local repository, and rebase all the changes in your local branch on top of the upstream master.
 * The rebase command: git rebase -i
 * Cancel it : git rebase --abort
 * Resolve conflict: git mergetool `<file>`
