@@ -22,7 +22,7 @@
 * [Valgrind] (https://github.com/cmu-db/peloton/wiki/Valgrind)
 * [Perf] (https://github.com/cmu-db/peloton/wiki/Perf)
 * [Strace] (https://github.com/cmu-db/peloton/wiki/Strace)
-* [Commands](https://github.com/cmu-db/peloton/wiki/Commands)
+* [Unix](https://github.com/cmu-db/peloton/wiki/Unix-Commands)
 
 ### Development Notes
 * [Architecture](https://github.com/cmu-db/peloton/wiki/Architecture)
