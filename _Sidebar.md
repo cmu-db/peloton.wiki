@@ -27,9 +27,7 @@
 ### Development Notes
 * [Architecture](https://github.com/cmu-db/peloton/wiki/Architecture)
 * [Tile](https://github.com/cmu-db/peloton/wiki/Tile-Based-Architecture)
-* [Query Plan](https://github.com/cmu-db/peloton/wiki/Query-Plan)
 * [Adding an Operator](https://github.com/cmu-db/peloton/wiki/Adding-an-SQL-Operator)
-* [Expression System](https://github.com/cmu-db/peloton/wiki/Postgres-Expression-System)
 * [Concurrency Control](https://github.com/cmu-db/peloton/wiki/MVCC)
 * [Write-Ahead Logging](https://github.com/cmu-db/peloton/wiki/Write-Ahead-Logging)
 * [Plan Caching](https://github.com/cmu-db/peloton/wiki/Plan-Caching)
