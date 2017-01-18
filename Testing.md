@@ -14,9 +14,9 @@ If your machine has more than `8 GB` DRAM and `4 physical cores`, you can increa
 make check -j4
 ```
 
-### Build and Run SPECIFIC Unit Test Case
+### Build and Run INDIVIDUAL Unit Test Case
 
-Here's the command to build a particular test:
+Here's the command to build an individual test:
 
 ```Shell
 make $TEST_NAME
@@ -26,7 +26,7 @@ make $TEST_NAME
 ```Shell
 make sample_test
 ```
-To run a particular test using `ctest`, list the test cases:
+To run an [individual test](https://cmake.org/Wiki/CMake/Testing_With_CTest#Running_Individual_Tests) using `ctest`, list the test cases:
 
 ```Shell
 ctest -N
@@ -37,8 +37,9 @@ Then run it thus:
 ```Shell
 ctest -I 26,26 -V
 ```
+### Valgrind Command
 
-**ADVANCED ALTERNATIVE:** Here's the `valgrind` command to run only a particular test (once it has already been built) :
+***ADVANCED:*** Here's the `valgrind` command to run an individual test (once it has already been built) :
 
 ```Shell
 valgrind "--trace-children=yes" "--leak-check=full" "--track-origins=yes" "--soname-synonyms=somalloc=*jemalloc*" "--error-exitcode=1" "--suppressions=/$LOCATION_OF_PELOTON_SOURCE_DIR/third_party/valgrind/valgrind.supp /$LOCATION_OF_PELOTON_BUILD_DIR/test/$TEST_NAME
