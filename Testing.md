@@ -26,8 +26,19 @@ make $TEST_NAME
 ```Shell
 make sample_test
 ```
+To run a particular test using `ctest`, list the test cases:
 
-Here's the `valgrind` command to run only a particular test (once it has already been built) :
+```Shell
+ctest -N
+```
+
+Then run it thus:
+
+```Shell
+ctest -I 26,26 -V
+```
+
+**ADVANCED ALTERNATIVE:** Here's the `valgrind` command to run only a particular test (once it has already been built) :
 
 ```Shell
 valgrind "--trace-children=yes" "--leak-check=full" "--track-origins=yes" "--soname-synonyms=somalloc=*jemalloc*" "--error-exitcode=1" "--suppressions=/$LOCATION_OF_PELOTON_SOURCE_DIR/third_party/valgrind/valgrind.supp /$LOCATION_OF_PELOTON_BUILD_DIR/test/$TEST_NAME
