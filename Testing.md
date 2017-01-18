@@ -3,6 +3,12 @@
 By default, all the test cases are run under [Valgrind](https://github.com/cmu-db/peloton/wiki/Valgrind). To run all the unit test cases :
 
 ```
+make check -j2
+```
+
+If your machine has more than `8 GB` DRAM and `4 physical cores`, you can increase the concurrency settings of make.
+
+```
 make check -j4
 ```
 
