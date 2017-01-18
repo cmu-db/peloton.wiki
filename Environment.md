@@ -32,13 +32,13 @@ Please **comment** your code. Comment all the class definitions, non-trivial mem
 We follow the [Google C++ style guide](https://google.github.io/styleguide/cppguide.html). As they mention in that guide, these rules exist to keep the code base manageable while still allowing coders to use C++ language features productively.
 Make sure that you follow the [naming rules](https://google.github.io/styleguide/cppguide.html#General_Naming_Rules). For instance, use `class UpperCaseCamelCase` for type names, `int lower_case_with_underscores` for variable/method/function names.
 
-Please refrain from using any libraries other than the `STL` (and `googletest` for unit testing) without contacting me.
+Please refrain from using any libraries other than the `STL` (and `googletest` for unit testing) without contacting us.
  
 ## Directory Structure
 
 Organize source code files into relevant folders based on their functionality. Separate binary files from source files, and production code from testing code. 
 
-In general, the `src` directory contains all the production code, the `test` directory contains all the testing code, and the `build` directory contains all the built binary files. Within the `src` directory, the `src/backend` directory contains all the Peloton files, while the `src/postgres` directory contains all the Postgres files. Within the Peloton directory, `src/backend/storage' contains files related to our storage engine, while `src/backend/index` contains files related to the auxiliary access structures.
+In general, the `src` directory contains all the production code, the `test` directory contains all the testing code, and the `build` directory contains all the built binary files. Within the `src` directory, `src/storage' contains files related to our storage engine, while `src/index` contains files related to the indexes, etc..
 
 ## Source Code Management
 
@@ -48,11 +48,9 @@ Please update or add a `.gitignore` file to exclude unwanted files (e.g. the bui
 
 ## Build System
 
-We use `autotools` for building Peloton. In particular, we use `automake` for automatically generating `Makefile.in` files. You will probably only need to add file names to existing automake files (with extension `.am`), or create an automake file similar to an already existing one in your project. 
+We use `cmake` for building Peloton. In particular, we use `cmake` for automatically generating `Makefile` files. You will probably _not_ need to add file names to existing cmake files (with extension `CMakeLists.txt`) since the cmake script automatically collects all files with `cpp` extension.
 
-Each module in Peloton has its own automake file. For instance, here's the [Makefile.am](https://github.com/cmu-db/peloton/blob/master/src/backend/storage/Makefile.am) within the storage (`src/backend/storage`) module. If we want add another file `foo.cpp` within the storage module, then we should add it to `storage_FILES` in the Makefile.am. On the other hand, if we want to add a new `baz` module, then we can create a new Makefile.am similar to the one in the storage module, and store it in `src/backend/baz` directory. Then, we can include it in the higher-level [Makefile.am](https://github.com/cmu-db/peloton/blob/master/src/Makefile.am) within the `src` directory.
-
-In case you are curious about `autotools`, here's a short [tutorial](https://www.gnu.org/software/automake/manual/html_node/Autotools-Introduction.html).
+In case you are curious about `cmake`, here's a short [introduction](http://derekmolloy.ie/hello-world-introductions-to-cmake/).
 
 ## Compiler
 
