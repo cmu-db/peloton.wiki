@@ -38,7 +38,7 @@ Please refrain from using any libraries other than the `STL` (and `googletest` f
 
 Organize source code files into relevant folders based on their functionality. Separate binary files from source files, and production code from testing code. 
 
-In general, the `src` directory contains all the production code, the `test` directory contains all the testing code, and the `build` directory contains all the built binary files. Within the `src` directory, `src/storage' contains files related to our storage engine, while `src/index` contains files related to the indexes, etc..
+In general, the `src` directory contains all the production code, the `test` directory contains all the testing code, and the `build` directory contains all the built binary files. Within the `src` directory, `src/storage` contains files related to our storage engine, while `src/index` contains files related to the indexes, etc..
 
 ## Source Code Management
 
