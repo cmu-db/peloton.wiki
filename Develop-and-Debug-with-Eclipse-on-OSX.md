@@ -9,7 +9,6 @@ Eclipse NEON  [Download](http://www.eclipse.org/downloads/packages/eclipse-ide-c
 5. Select `Main` tab, set Remote C/C++ exe file path, E.g `/usr/local/bin/peloton`
 6. Enter remote source-code path into `Remote Workspace Directory`, E.g `/home/username/peloton/`
 7. Enter `export LD_LIBRARY_PATH=/usr/local/lib/` into Prerun commands
-8. Select `Arguments` tab, set program arguments as `-D path_to_your_data_directory`, where you run `initdb`.
 
 # Synchronize Code
 1. Modify and save following shell script:
