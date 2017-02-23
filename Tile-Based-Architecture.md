@@ -48,7 +48,7 @@ The value stored in the first column of the first row of X represents the values
 
 For all the attributes that a column in a logical tile maps to, the DBMS uses the same list of tuple offsets during materialization. It is possible for two columns in a logical tile (with unique offset lists) to map to the same attribute in a physical tile. This is exemplified by the second and the third columns of X. To simplify the abstraction, we restrict logical tiles from referring to other logical tiles, meaning that every logical tile column maps to an attribute in a physical tile.
 
-**SOURCE CODE**: [Logical tile](https://github.com/cmu-db/peloton/blob/master/src/backend/executor/logical_tile.h).
+**SOURCE CODE**: [Logical tile](https://github.com/cmu-db/peloton/blob/master/src/executor/logical_tile.cpp).
 
 ## Join Operator in Logical Tile Algebra
 
@@ -56,4 +56,4 @@ The join operator takes in a pair of logical tiles X and Y , and then evaluates 
 
 ![(Join Logical Tile Algebra Diagram)](images/join.png)
 
-**SOURCE CODE**: [Nested Loop Join Executor](https://github.com/cmu-db/peloton/blob/master/src/backend/executor/nested_loop_join_executor.cpp).
+**SOURCE CODE**: [Nested Loop Join Executor](https://github.com/cmu-db/peloton/blob/master/src/executor/nested_loop_join_executor.cpp).
