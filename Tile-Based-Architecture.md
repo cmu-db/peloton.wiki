@@ -32,7 +32,7 @@ The fundamental physical storage unit of the DBMS is a tile tuple. Informally, a
 
 Consider the table layout shown above. The table comprises of three tile groups (A, B, C), that each contain a disparate number of physical tiles. The tile group A consists of two tiles (A-1, A-2). The tile A-1 contains the first three attributes (ID, IMAGE-ID, NAME) of the table, while the tile A-2 contains the remaining two attributes (PRICE, DATA). These two tiles form the tile group A.
 
-**SOURCE CODE**: [Physical tile](https://github.com/cmu-db/peloton/blob/master/src/backend/storage/tile.h) and [tile group](https://github.com/cmu-db/peloton/blob/master/src/backend/storage/tile_group.h).
+**SOURCE CODE**: [Physical tile](https://github.com/cmu-db/peloton/blob/master/src/storage/tile.cpp) and [tile group](https://github.com/cmu-db/peloton/blob/master/src/storage/tile_group.cpp).
 
 ## Logical Tile
 
