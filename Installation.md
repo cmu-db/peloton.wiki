@@ -9,7 +9,7 @@ Peloton is known to work on the following platforms. Please note that it will no
 
 1. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/script/installation/packages.sh) using this script.
 >```
->sudo sh ./script/installation/packages.sh
+>sudo bash ./script/installation/packages.sh
 >```
 
 2. Now, go to the [Build Peloton](https://github.com/cmu-db/peloton/wiki/Installation#build-peloton) step.
