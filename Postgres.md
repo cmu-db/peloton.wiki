@@ -5,7 +5,7 @@
 
 ### Github Repositories
 * Peloton: https://github.com/cmu-db/peloton
-* Postgres: https://github.com/cmu-db/postgres
+* Postgres: https://github.com/postgres/postgres
 
 ### Documentation
 * [PSQL wired protocol] (https://www.postgresql.org/docs/9.1/static/protocol.html)
