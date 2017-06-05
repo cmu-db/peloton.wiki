@@ -23,8 +23,16 @@ If you are a student a CMU, then please complete the following tasks:
 
 3. Install the <a href="https://github.com/cmu-db/peloton/wiki/Installation#ubuntu-quick-setup">required packages</a> for the system.
 
-## Testing & Running System
+## Running the System
 
 1. Build the system using <a href="https://github.com/cmu-db/peloton/wiki/Installation#build-peloton">these instructions</a>.
 
 2. Start the system from the <a href="https://github.com/cmu-db/peloton/wiki/Terminal">command-line</a> and connect to it with the Postgres terminal. 
+
+## Benchmarking
+
+The basic test that you should do for benchmarking the system is to run TPC-C. Our <a href="https://github.com/oltpbenchmark/oltpbench">OLTP-Bench</a> supports Peloton out of the box.
+
+* You can directly invoke OLTP-Bench's command-line interface. See these <a href="https://github.com/cmu-db/peloton/wiki/OLTPBenchmark">instructions</a>.
+
+* Alternatively, you can use our <a href="https://github.com/cmu-db/peloton/tree/master/script/oltpbenchmark/testbed">deployment script</a> for running multiple trials.
