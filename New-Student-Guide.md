@@ -1,0 +1,30 @@
+The following is a guide for new students to get started on the **Peloton** project. 
+
+## Administrative
+
+If you are a student a CMU, then please complete the following tasks:
+
+1. Ask Andy to add you to the `peloton-dev` mailing list.
+
+2. Ask Andy to add you to CMU-DB Slack channel. There are three channels relevant to the project:
+    * `#peloton` -- The main discussion for the project. Post all development related questions here.
+    * `#peloton-tf` -- This channel is for the students working on the autonomous components of the system.
+    * `#peloton-test` -- This is for discussion about Peloton's testing framework.
+    
+3. If you need access to the team's testing and development machines, ask <a href="http://www.cs.cmu.edu/~malin199/">Lin Ma</a> to create you an account.
+
+4. If you want a seat in the 9th floor lab (GHC 9022), please email <a href="csd.cs.cmu.edu/people/staff/jessica-packer">Jessica Packer</a> (CC Andy) to get a key. Please note that we have a limited number of seats in the lab so not everyone can get a spot. <b>Important:</b> Be sure to return the key before you leave CMU.
+
+## Development Environment
+
+1. If you are not using Linux on your laptop, then you need to follow <a href="https://github.com/cmu-db/peloton/wiki/Installation#osxwindows-quick-setup">these instructions</a> to setup a Vagrant VM on your local machine.
+
+2. Fork the Peloton repository into your personal repo. You will do all your development in this fork and submit <a href="https://github.com/cmu-db/peloton/pulls">pull requests</a> to the master branch.
+
+3. Install the <a href="https://github.com/cmu-db/peloton/wiki/Installation#ubuntu-quick-setup">required packages</a> for the system.
+
+## Testing & Running System
+
+1. Build the system using <a href="https://github.com/cmu-db/peloton/wiki/Installation#build-peloton">these instructions</a>.
+
+2. Start the system from the <a href="https://github.com/cmu-db/peloton/wiki/Terminal">command-line</a> and connect to it with the Postgres terminal. 
