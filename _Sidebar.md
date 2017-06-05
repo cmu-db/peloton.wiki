@@ -1,5 +1,6 @@
 ### Home
 * [Home](https://github.com/cmu-db/peloton/wiki)
+* [New Student Guide](https://github.com/cmu-db/peloton/New)
 
 ### Installation
 * [Installation](https://github.com/cmu-db/peloton/wiki/Installation)
