@@ -14,9 +14,7 @@ Here's the command for using [memcheck](http://valgrind.org/docs/manual/mc-manua
 
 Here's the command for using [callgrind](http://valgrind.org/docs/manual/cl-manual.html) for profiling Peloton.
 
-        valgrind --tool=callgrind --trace-children=yes ./src/peloton -D data &> /dev/null &
-
-        pg_ctl -D ./data stop
+        valgrind --tool=callgrind --trace-children=yes peloton &> /dev/null &
 
 You can use [kcachegrind](http://kcachegrind.sourceforge.net/html/Home.html) for viewing the collected profile files (i.e. the `callgrind.out.*` files).
 
