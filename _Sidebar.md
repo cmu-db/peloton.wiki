@@ -24,6 +24,7 @@
 * [Perf](https://github.com/cmu-db/peloton/wiki/Perf)
 * [Strace](https://github.com/cmu-db/peloton/wiki/Strace)
 * [Unix](https://github.com/cmu-db/peloton/wiki/Unix-Commands)
+* [Jenkins](https://github.com/cmu-db/peloton/wiki/Jenkins)
 
 ### Development Notes
 * [Architecture](https://github.com/cmu-db/peloton/wiki/Architecture)
