@@ -50,5 +50,5 @@ python formatter.py --help
 
 `EXAMPLE:`
 ```Shell
-make sample_test
+python formatter.py -c -d ../../src/
 ```
