@@ -36,3 +36,7 @@ The basic test that you should do for benchmarking the system is to run TPC-C. O
 * You can directly invoke OLTP-Bench's command-line interface. See these <a href="https://github.com/cmu-db/peloton/wiki/OLTPBenchmark">instructions</a>.
 
 * Alternatively, you can use our <a href="https://github.com/cmu-db/peloton/tree/master/script/oltpbenchmark/testbed">deployment script</a> for running multiple trials.
+
+## Code Style
+
+For students who use Clion, you can set your code style: Settings -> Editor -> Code Style -> C/C++ -> Set from...(upper right corner) -> Predefined Style -> Google. It is really helpful if you want to avoid conflictions from format when you first pull request.
