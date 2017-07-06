@@ -41,4 +41,14 @@ The basic test that you should do for benchmarking the system is to run TPC-C. O
 
 For students who use Clion, you can set your code style: Settings -> Editor -> Code Style -> C/C++ -> Set from...(upper right corner) -> Predefined Style -> Google. It is really helpful if you want to avoid conflictions from format when you first pull request.
 
-Fortunately, you can run <a herf="https://github.com/cmu-db/peloton/blob/master/script/formatting/formatter.py to modify your">formatter script</a>
+Fortunately, you can run <a href="https://github.com/cmu-db/peloton/blob/master/script/formatting/formatter.py to modify your">formatter script</a> to modify your code format. 
+
+* You can run 
+```Shell
+python formatter.py --help
+```
+
+`EXAMPLE:`
+```Shell
+make sample_test
+```
