@@ -18,7 +18,7 @@
 
 ### Development Tools
 * [Eclipse](https://github.com/cmu-db/peloton/wiki/Eclipse)
-* [OSX Development](https://github.com/cmu-db/peloton/wiki/Develop-and-Debug-with-CLion-on-macOS)
+* [macOS Development](https://github.com/cmu-db/peloton/wiki/Develop-and-Debug-with-CLion-on-macOS)
 * [GDB](https://github.com/cmu-db/peloton/wiki/GDB)
 * [Valgrind](https://github.com/cmu-db/peloton/wiki/Valgrind)
 * [Perf](https://github.com/cmu-db/peloton/wiki/Perf)
