@@ -86,6 +86,12 @@ If your system reports error then please try the following alternative instead (
 cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALL=False ..
 ```
 
+If your system can not find llvm under macOS, please try with following:
+
+```sh
+cmake -DCMAKE_PREFIX_PATH=`llvm-config-3.7 --prefix` ..
+```
+
 For building a debug mode binary, please run the following command:
 
 ```sh
