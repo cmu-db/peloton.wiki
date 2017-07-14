@@ -3,7 +3,7 @@
 Peloton is known to work on the following platforms. Please note that it will not compile on 32-bit systems.
 
 * Ubuntu Linux 14.04+ (64-bit)
-* <s>Mac OS X 10.9+ (64-bit)</s>
+* macOS 10.12+ (64-bit)</s>
 
 ## Ubuntu Quick Setup
 
