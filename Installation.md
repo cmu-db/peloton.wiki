@@ -7,13 +7,20 @@ Peloton is known to work on the following platforms. Please note that it will no
 
 ## Ubuntu Quick Setup
 
-1. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/script/installation/packages.sh) using this script.
+1. Clone Peloton repo
 
     ```sh
-    sudo bash ./script/installation/packages.sh
+    git clone --recursive https://github.com/cmu-db/peloton.git
     ```
 
-2. Now, go to the [Build Peloton](https://github.com/cmu-db/peloton/wiki/Installation#build-peloton) step.
+2. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/script/installation/packages.sh) using this script.
+
+    ```sh
+    cd peloton/script/installation
+    sudo bash packages.sh
+    ```
+
+3. Now, go to the [Build Peloton](https://github.com/cmu-db/peloton/wiki/Installation#build-peloton) step.
 
 ## OSX/Windows Quick Setup
 
