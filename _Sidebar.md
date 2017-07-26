@@ -29,7 +29,8 @@
 ### Development Notes
 * [Architecture](https://github.com/cmu-db/peloton/wiki/Architecture)
 * [Tile](https://github.com/cmu-db/peloton/wiki/Tile-Based-Architecture)
-* [Adding an Operator](https://github.com/cmu-db/peloton/wiki/Adding-an-SQL-Operator)
+* [Adding Operator](https://github.com/cmu-db/peloton/wiki/Adding-an-SQL-Operator)
+* [Adding Configuration Parameter](https://github.com/cmu-db/peloton/wiki/Adding-New-Configuration-Parameters)
 * [Concurrency Control Protocol](https://github.com/cmu-db/peloton/wiki/Concurrency-Control-Protocol)
 * [Epoch-Based Transaction Management](https://github.com/cmu-db/peloton/wiki/Epoch-Based-Transaction-Management)
 * [Write-Ahead Logging](https://github.com/cmu-db/peloton/wiki/Write-Ahead-Logging)
