@@ -1,4 +1,4 @@
-With new configuration manager, you can define new configurations and modify them in [**src/include/configuration/configuration.h**](https://github.com/lixupeng/peloton/blob/pg_config/src/include/configuration/configuration.h), using macros **CONFIG_*** and **REGISTER** which are similar to that in gflags.
+With new configuration manager, you can define new configurations and modify them in [**src/include/configuration/configuration.h**](https://github.com/lixupeng/peloton/blob/pg_config/src/include/configuration/configuration.h), using macros **CONFIG_*** and **REGISTER** which are similar to those in gflags.
 
 ## Define a new configuration
 There are two steps needed to define a configuration:
