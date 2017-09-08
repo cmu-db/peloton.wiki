@@ -1,5 +1,6 @@
 # Requirement
-* CLion: Use CMU student email to get 1 year free access to [CLion Professional Edition](https://www.jetbrains.com/student/) 
+* CLion: Use CMU student email to get 1-year free access to [CLion Professional Edition](https://www.jetbrains.com/student/) 
+* Xcode: You may need to update your Xcode to 8.x, check out [here](https://developer.apple.com/download/more/?q=xcode)
 
 # Setup
 * In CLion, select **Check out from version control (GitHub)**, clone peloton repository.
