@@ -13,7 +13,7 @@ If you are a student a CMU, then please complete the following tasks:
     
 3. If you need access to the team's testing and development machines, ask <a href="http://www.cs.cmu.edu/~malin199/">Lin Ma</a> to create you an account.
 
-4. If you want a seat in the 9th floor lab (GHC 9022), please email <a href="csd.cs.cmu.edu/people/staff/jessica-packer">Jessica Packer</a> (CC Andy) to get a key. Please note that we have a limited number of seats in the lab so not everyone can get a spot. <b>Important:</b> Be sure to return the key before you leave CMU.
+4. If you want a seat in the 9th floor lab (GHC 9022), please email <a href="http://csd.cs.cmu.edu/people/staff/jessica-packer">Jessica Packer</a> (CC Andy) to get a key. Please note that we have a limited number of seats in the lab so not everyone can get a spot. <b>Important:</b> Be sure to return the key before you leave CMU.
 
 ## Development Environment
 
@@ -41,7 +41,7 @@ The basic test that you should do for benchmarking the system is to run TPC-C. O
 
 For students who use Clion, you can set your code style: Settings -> Editor -> Code Style -> C/C++ -> Set from...(upper right corner) -> Predefined Style -> Google. It is really helpful if you want to avoid conflictions from format when you first pull request.
 
-Fortunately, you can run <a href="https://github.com/cmu-db/peloton/blob/master/script/formatting/formatter.py to modify your">formatter script</a> to modify your code format. 
+Fortunately, you can run the <a href="https://github.com/cmu-db/peloton/blob/master/script/formatting/formatter.py">formatter script</a> to modify your code format. 
 
 * You can run 
 ```Shell
