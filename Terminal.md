@@ -8,7 +8,7 @@ Launch the peloton binary (which should be accessible on your PATH)
 ```
 peloton
 ```
-You could also launch Peloton on a custom port as follows
+The default port number is 15721. You could also launch Peloton on a custom port as follows
 
 ```
 peloton -port 5432
