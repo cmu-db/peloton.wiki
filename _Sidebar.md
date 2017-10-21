@@ -38,3 +38,4 @@
 * [Postgres](https://github.com/cmu-db/peloton/wiki/Postgres)
 * [TPC-H Status](https://github.com/cmu-db/peloton/wiki/TPC-H-Status)
 * [Optimizer](https://github.com/cmu-db/peloton/wiki/Optimizer)
+* [CMU Dev Machines](https://github.com/cmu-db/peloton/wiki/CMU-Dev-Team-Machines)
