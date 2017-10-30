@@ -25,6 +25,7 @@
 * [Strace](https://github.com/cmu-db/peloton/wiki/Strace)
 * [Unix](https://github.com/cmu-db/peloton/wiki/Unix-Commands)
 * [Jenkins](https://github.com/cmu-db/peloton/wiki/Jenkins)
+* [Figure Tool](https://github.com/cmu-db/peloton/wiki/Figure-Tool)
 
 ### Development Notes
 * [Architecture](https://github.com/cmu-db/peloton/wiki/Architecture)
