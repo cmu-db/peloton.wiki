@@ -95,7 +95,7 @@ Enter the `build` directory and run `cmake`:
 If your system reports error then please try the following alternative instead (it is caused by code coverage not being supported under release mode):
 
 ```sh
-cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALL=False ..
+cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALLS=False ..
 ```
 
 If your system can not find llvm under macOS, please try with following:
