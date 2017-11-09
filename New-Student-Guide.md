@@ -21,7 +21,9 @@ If you are a student a CMU, then please complete the following tasks:
 
 2. Fork the Peloton repository into your personal repo. You will do all your development in this fork and submit <a href="https://github.com/cmu-db/peloton/pulls">pull requests</a> to the master branch.
 
-3. Install the <a href="https://github.com/cmu-db/peloton/wiki/Installation#ubuntu-quick-setup">required packages</a> for the system.
+3. Install the Peloton <a href="https://github.com/cmu-db/peloton/tree/master/script/git-hooks">pre-commit hook</a> to run automatic validation before every commit. 
+
+4. Install the <a href="https://github.com/cmu-db/peloton/wiki/Installation#ubuntu-quick-setup">required packages</a> for the system.
 
 ## Running the System
 
