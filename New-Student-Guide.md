@@ -41,6 +41,8 @@ The basic test that you should do for benchmarking the system is to run TPC-C. O
 
 ## Code Style
 
+A documentation of the preferred coding style for Peloton can be found [here](https://github.com/cmu-db/peloton/blob/master/script/coding_style.md). Please read this guide before starting development.
+
 For students who use Clion, you can set your code style: Settings -> Editor -> Code Style -> C/C++ -> Set from...(upper right corner) -> Predefined Style -> Google. It is really helpful if you want to avoid conflictions from format when you first pull request.
 
 Fortunately, you can run the <a href="https://github.com/cmu-db/peloton/blob/master/script/formatting/formatter.py">formatter script</a> to modify your code format. 
