@@ -1,0 +1,7 @@
+List the things that we want to do after the end of the semester during the code clean-up week:
+
+* Make everything `enum class` [Andy]
+* Remove hacky "# of threads + 3" [Rohit]
+
+
+
