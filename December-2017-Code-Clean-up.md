@@ -2,6 +2,6 @@ List the things that we want to do after the end of the semester during the code
 
 * Make everything `enum class` [Andy]
 * Remove hacky "# of threads + 3" [Rohit]
-
+* Network Layer clean-up [Tianyu, Tianyi] 
 
 
