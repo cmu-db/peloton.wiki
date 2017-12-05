@@ -7,4 +7,5 @@ List the things that we want to do after the end of the semester during the code
 * Change the variable name `catalog_ptr` to `storage_manager_ptr` in Codegen [Tony]
 * Introduce better Java testing for script/jdbc (maybe JUnit) [Tianyu]
 * `sqrt`, `ceil`, `pow`, `exp`, and many other mathematical functions have LLVM intrinsic implementations that may be faster than calling into C++ [Prashanth]
+* Remove redundant `Transaction` pointer argument for compiled plans; can be obtained from provided `ExecutorContext` argument [Prashanth]
 * Create a script for updating the file header copyright and apply it [Tony]
