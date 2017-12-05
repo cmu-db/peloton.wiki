@@ -23,6 +23,9 @@ Open `Project Properties`->`C/C++ Build`->`Settings`->`Tool Settings`->`GCC C++ 
 
 Since CDT 8.3 there is a new "Dialect" option in the compiler option settings, see: https://wiki.eclipse.org/CDT/User/NewIn83#Toolchains
 
+In Eclipse Neon: Open `Project`->`Properties`->`C/C++ General`->`Preprocessor Include Paths, Macros etc.`->`Providers`->`CDT GCC Built-in Compiler Settings`. Put "-std=c++0x" at the end of `Command to get compiler specs:`.
+
+
 ### To make the code completion and code analysis work:
 
 You should add the option -std=c++0x to the scanner discovery in `Project Properties`->`C/C++ Build` ->`discovery Options` in the field "compiler invocation arguments" (note the warning at the bottom of the page).
