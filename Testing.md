@@ -37,6 +37,10 @@ Then run it thus:
 ```Shell
 ctest -I 26,26 -V
 ```
+### Write new Unit Test Cases
+
+Refer to the README in the `test` subfolder: https://github.com/cmu-db/peloton/blob/master/test/README.md
+
 ### Valgrind Command
 
 ***ADVANCED:*** Here's the `valgrind` command to run an individual test (once it has already been built) :
