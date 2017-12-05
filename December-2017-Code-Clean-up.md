@@ -6,4 +6,4 @@ List the things that we want to do after the end of the semester during the code
 * Unify logging thread pool and worker thread pool [Tianyi]
 * Change the variable name `catalog_ptr` to `storage_manager_ptr` in Codegen [Tony]
 * Introduce better Java testing for script/jdbc (maybe JUnit) [Tianyu]
-
+* `sqrt`, `ceil`, `pow`, `exp`, and many other mathematical functions have LLVM intrinsic implementations that may be faster than calling into C++ [Prashanth]
