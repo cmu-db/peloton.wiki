@@ -9,3 +9,4 @@ List the things that we want to do after the end of the semester during the code
 * `sqrt`, `ceil`, `pow`, `exp`, and many other mathematical functions have LLVM intrinsic implementations that may be faster than calling into C++ [Prashanth]
 * Remove redundant `Transaction` pointer argument for compiled plans; can be obtained from provided `ExecutorContext` argument [Prashanth]
 * Create a script for updating the file header copyright and apply it [Tony]
+* Redesign thread pool class and eliminate one of the two different classes in the code base now [Tianyu]
