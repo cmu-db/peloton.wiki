@@ -60,6 +60,8 @@ Peloton is known to work on the following platforms. Please note that it will no
 Make sure you have the right version of clang installed. Check by running `clang --version`. Peloton will build on any version higher than `Apple LLVM version 8.0.0 (clang-800.0.42.1) `
 If you have a lower version, specify version of Xcode and download from [here](https://developer.apple.com/download/more/?q=xcode)
 
+1. Xcode: Update your Xcode to 8.x, check out [here](https://developer.apple.com/download/more/?q=xcode)
+
 ### Vagrant Reload
 
 In case you wish to [reload](https://docs.vagrantup.com/v2/cli/reload.html) the virtual machine so that any changes made in the Vagrantfile take effect, use this command:
