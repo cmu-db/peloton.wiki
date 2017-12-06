@@ -62,14 +62,31 @@ If you have a lower version, specify version of Xcode and download from [here](h
 
 1. Xcode: Update your Xcode to 8.x, check out [here](https://developer.apple.com/download/more/?q=xcode)
 
-### Vagrant Reload
-
 2. Clone Peloton repo
 
     ```sh
     git clone --recursive https://github.com/cmu-db/peloton.git
     ```
+3. Install the packages in the [package list](https://github.com/cmu-db/peloton/blob/master/script/installation/packages.sh) using this script. 
 
+    ```sh
+    cd peloton/script/installation
+    bash packages.sh
+    ```
+You might meet some permission problem. You can change the owner of the files. Here are some useful commands.
+    
+    ```sh
+    sudo chown root /usr/local/bin/brew
+    sudo chown -R $(whoami) /usr/local/Cellar
+    ```
+4. Enter the `build` directory and run `cmake`:
+
+    ```sh
+    mkdir -p build
+    cd build
+    export LLVM_DIR=/usr/local/Cellar/llvm@3.7/3.7.1/lib/llvm-3.7
+    cmake -DCMAKE_BUILD_TYPE=Release ..
+    ```
 
 In case you wish to [reload](https://docs.vagrantup.com/v2/cli/reload.html) the virtual machine so that any changes made in the Vagrantfile take effect, use this command:
 
