@@ -57,9 +57,6 @@ Peloton is known to work on the following platforms. Please note that it will no
 
 ### OSX Installation without Vagrant
 
-Make sure you have the right version of clang installed. Check by running `clang --version`. Peloton will build on any version higher than `Apple LLVM version 8.0.0 (clang-800.0.42.1) `
-If you have a lower version, specify version of Xcode and download from [here](https://developer.apple.com/download/more/?q=xcode)
-
 1. Xcode: Update your Xcode to 8.x, check out [here](https://developer.apple.com/download/more/?q=xcode)
 
 2. Clone Peloton repo
@@ -73,12 +70,13 @@ If you have a lower version, specify version of Xcode and download from [here](h
     cd peloton/script/installation
     bash packages.sh
     ```
-You might meet some permission problem. You can change the owner of the files. Here are some useful commands.
+    You might meet some permission problem. You can change the owner of the files. Here are some useful commands.
     
     ```sh
     sudo chown root /usr/local/bin/brew
     sudo chown -R $(whoami) /usr/local/Cellar
     ```
+
 4. Enter the `build` directory and run `cmake`:
 
     ```sh
