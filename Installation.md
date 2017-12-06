@@ -64,6 +64,13 @@ If you have a lower version, specify version of Xcode and download from [here](h
 
 ### Vagrant Reload
 
+2. Clone Peloton repo
+
+    ```sh
+    git clone --recursive https://github.com/cmu-db/peloton.git
+    ```
+
+
 In case you wish to [reload](https://docs.vagrantup.com/v2/cli/reload.html) the virtual machine so that any changes made in the Vagrantfile take effect, use this command:
 
 ```sh
