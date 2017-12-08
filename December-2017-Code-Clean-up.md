@@ -12,3 +12,4 @@ List the things that we want to do after the end of the semester during the code
 * Redesign thread pool class and eliminate one of the two different classes in the code base now [Tianyu]
 * Figure out a way to eliminate singletons (dependency injection vs. manual passing of objects) [Tianyu]
 * Figure out what we want to do about settings/settings.cpp [Tianyu]
+* Remove this LOG_DEBUG line : https://github.com/cmu-db/peloton/blob/ffeb0819fc032d2444bd933563cf4ebbeb138ba1/test/executor/copy_test.cpp#L91 [Rohit]
