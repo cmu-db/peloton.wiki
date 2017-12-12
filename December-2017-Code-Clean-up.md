@@ -23,4 +23,5 @@ List the things that we want to do after the end of the semester during the code
 * Audit test case output to reduce the number lines printed. NumericValue::MathTest is the biggest offender.
 * Audit the number of time that we copy the query result.
 * Check whether triggers are still working and whether they can invoke the new UDFs.
-
+* Make sure the default size of the LockFreeArray is not 1million. Check uses of this class. Decide whether to get rid of it and replace it with... some other concurrent data structure?
+* Don't create the stats table on first use. Create when the system boots up.
