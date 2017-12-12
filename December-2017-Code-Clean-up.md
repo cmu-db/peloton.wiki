@@ -17,9 +17,10 @@ List the things that we want to do after the end of the semester during the code
 * Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Anyone]
 * Make all public data members private [Andy]
 * Make sure that all important variables are clearly defined and explained.
-* Look for FIXMEs.
+* Audit the FIXME and TODO to figure out what is real versus what can be removed. If it is real, then we should create an issue for it. Be as specific as possible in the write-up.
 * Make GetInfo be uniform.
 * Make sure that we don't call printf/cout anywhere. Check the source validator script to remove whitelist entries.
 * Audit test case output to reduce the number lines printed. NumericValue::MathTest is the biggest offender.
 * Audit the number of time that we copy the query result.
+* Check whether triggers are still working and whether they can invoke the new UDFs.
 
