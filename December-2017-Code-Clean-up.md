@@ -25,9 +25,10 @@ List the things that we want to do after the end of the semester during the code
 * Check whether triggers are still working and whether they can invoke the new UDFs.
 * Make sure the default size of the LockFreeArray is not 1million. Check uses of this class. Decide whether to get rid of it and replace it with... some other concurrent data structure?
 * Don't create the stats table on first use. Create when the system boots up.
-* Make sure that all classes are in the proper namespace. We should add a script to automatically enforce this. #491 [Andy]
+* Make sure that all classes are in the proper namespace. We should add a script to automatically enforce this. [#491](https://github.com/cmu-db/peloton/issues/491)#491 [Andy]
 * Audit the list of directories and see whether put some directories inside of each other. Here some possible things to move:
     * 'src/container' -> 'src/common/container'
     * 'src/util' -> 'src/common/util'
     * 'src/threadpool' -> 'src/common/threadpool'
     * 'src/statistics' -> 'src/storage/statistics'
+* Go through the issues and remove ones that are fixed, no longer an issue, or stupid. [Andy]
