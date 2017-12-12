@@ -13,4 +13,5 @@ List the things that we want to do after the end of the semester during the code
 * Figure out a way to eliminate singletons (dependency injection vs. manual passing of objects) [Tianyu]
 * Figure out what we want to do about settings/settings.cpp [Tianyu]
 * Remove this LOG_DEBUG line : https://github.com/cmu-db/peloton/blob/ffeb0819fc032d2444bd933563cf4ebbeb138ba1/test/executor/copy_test.cpp#L91 [Rohit]
+* Add support for Array [Aaron]
 * Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Anyone]
