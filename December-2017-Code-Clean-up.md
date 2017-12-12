@@ -16,3 +16,10 @@ List the things that we want to do after the end of the semester during the code
 * Add support for Array [Aaron]
 * Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Anyone]
 * Make all public data members private [Andy]
+* Make sure that all important variables are clearly defined and explained.
+* Look for FIXMEs.
+* Make GetInfo be uniform.
+* Make sure that we don't call printf/cout anywhere. Check the source validator script to remove whitelist entries.
+* Audit test case output to reduce the number lines printed. NumericValue::MathTest is the biggest offender.
+* Audit the number of time that we copy the query result.
+
