@@ -32,3 +32,4 @@ List the things that we want to do after the end of the semester during the code
     * 'src/threadpool' -> 'src/common/threadpool'
     * 'src/statistics' -> 'src/storage/statistics'
 * Go through the issues and remove ones that are fixed, no longer an issue, or stupid. [Andy]
+* Add Doxygen-style comments to all functions. We should convert existing comments to the new format.
