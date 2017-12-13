@@ -33,4 +33,4 @@ List the things that we want to do after the end of the semester during the code
     * 'src/statistics' -> 'src/storage/statistics'
 * Go through the issues and remove ones that are fixed, no longer an issue, or stupid. [Andy]
 * Add Doxygen-style comments to all functions. We should convert existing comments to the new format.
-* Specify where is each template being used in cuckoo_map.cpp. [Tianyi]
+* Specify where is each template being used in cuckoo_map.cpp. (https://github.com/cmu-db/peloton/blob/0f3ba1cb4f800580c699111b415d7fb05846e334/src/container/cuckoo_map.cpp#L91) [Tianyi]
