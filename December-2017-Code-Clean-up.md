@@ -35,3 +35,4 @@ List the things that we want to do after the end of the semester during the code
 * Add Doxygen-style comments to all functions. We should convert existing comments to the new format.
 * Specify where is each template being used in cuckoo_map.cpp. (https://github.com/cmu-db/peloton/blob/0f3ba1cb4f800580c699111b415d7fb05846e334/src/container/cuckoo_map.cpp#L91) [Tianyi]
 * Make the read-write set thread-safe? Can we just use the cuckoo hash map for this? [Tony]
+* Confirm and remove the unused [ClearGarbage](https://github.com/cmu-db/peloton/blob/master/src/gc/transaction_level_gc_manager.cpp#L264) function in GCManager to avoid confusion. We should also add more comments/documents to garbage collection if possible. [Lin]
