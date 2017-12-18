@@ -60,6 +60,7 @@ List the things that we want to do after the end of the semester during the code
 * Change build system to create `libpg_query` in build folder (instead of thirdparty) (https://github.com/cmu-db/peloton/issues/809#issuecomment-348318817) [Marcel]
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
 * Add comment to explain `StatementResult`. [Pooja]
+* Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]
 
 ## Longer Term Things:
 * Make all public data members private [Everyone]
