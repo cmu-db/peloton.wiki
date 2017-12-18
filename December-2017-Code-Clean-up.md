@@ -4,7 +4,7 @@ List the things that we want to do after the end of the semester during the code
 * Remove hacky "# of threads + 3" [Rohit]
 * Network Layer clean-up [Tianyu, Tianyi] 
 * Unify logging thread pool and worker thread pool [Tianyi]
-* Change the variable name `catalog_ptr` to `storage_manager_ptr` in Codegen [Tony]
+* ~~Change the variable name `catalog_ptr` to `storage_manager_ptr` in Codegen [Tony]~~ Fixed in Tony's branch
 * Introduce better Java testing for script/jdbc (maybe JUnit) [Tianyu]
 * `sqrt`, `ceil`, `pow`, `exp`, and many other mathematical functions have LLVM intrinsic implementations that may be faster than calling into C++ [Prashanth]
 * Remove redundant `Transaction` pointer argument for compiled plans; can be obtained from provided `ExecutorContext` argument [Prashanth]
