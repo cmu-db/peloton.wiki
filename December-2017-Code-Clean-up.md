@@ -1,10 +1,6 @@
 List the things that we want to do after the end of the semester during the code clean-up week:
 
-* Make all public data members private [Everyone]
-* Remove hacky "# of threads + 3" [Rohit]
-* Add support for Array [Aaron]
-* Audit the number of time that we copy the query result. [Prashasthi]
-
+## Things we can do now
 * Make everything `enum class` [Andy]
 * Network Layer clean-up [Tianyu, Tianyi] 
 * Unify logging thread pool and worker thread pool [Tianyi]
@@ -26,7 +22,7 @@ List the things that we want to do after the end of the semester during the code
    * Always use spaces instead of tabs
    * The last character of the returned string should not be a newline.
    * Use the predefined strings in StringUtil
-* Make sure that we don't call printf/cout anywhere. Check the source validator script to remove whitelist entries. [Andy]
+* Make sure that we don't call printf/cout anywhere. Check the source validator script to remove whitelist entries. [Kazuhiro]
    * Change Bw-Tree to not use their own printf. Switch that.
 * Audit test case output to reduce the number lines printed. NumericValue::MathTest is the biggest offender. [Haoxiang]
 * Finally add stack traces when we through an exception. [Mengran]
@@ -65,6 +61,13 @@ List the things that we want to do after the end of the semester during the code
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
 * Add comment to explain `StatementResult`. [Pooja]
 
+## Longer Term Things:
+* Make all public data members private [Everyone]
+* Remove hacky "# of threads + 3" [Rohit]
+* Add support for Array [Aaron]
+* Audit the number of time that we copy the query result. [Prashasthi]
+
+## Things that are harder that we will do later:
 * Introduce better Java testing for script/jdbc (maybe JUnit) [Tianyu]
 * `sqrt`, `ceil`, `pow`, `exp`, and many other mathematical functions have LLVM intrinsic implementations that may be faster than calling into C++ [Prashanth]
 * Create a script for updating the file header copyright and apply it (can be done with `formatter.py -h *` once https://github.com/cmu-db/peloton/pull/941 is merged in) [Andy]
