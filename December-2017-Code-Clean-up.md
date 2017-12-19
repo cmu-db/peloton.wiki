@@ -61,6 +61,7 @@ List the things that we want to do after the end of the semester during the code
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
 * ~~Add comment to explain `StatementResult`. [Pooja]~~
 * ~~Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]~~
+* [added on Dec/19] Add an underscore after each member variable name, e.g. `src/include/storage/tile_group.h` [Proposed by Tony]
 
 ## Longer Term Things:
 * Make all public data members private [Everyone]
