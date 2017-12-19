@@ -27,7 +27,6 @@
 * [Figure Tool](https://github.com/cmu-db/peloton/wiki/Figure-Tool)
 
 ### Development Notes
-* [Architecture](https://github.com/cmu-db/peloton/wiki/Architecture)
 * [Tile](https://github.com/cmu-db/peloton/wiki/Tile-Based-Architecture)
 * [Adding Operator](https://github.com/cmu-db/peloton/wiki/Adding-an-SQL-Operator)
 * [Adding Configuration Parameter](https://github.com/cmu-db/peloton/wiki/Adding-New-Configuration-Parameters)
