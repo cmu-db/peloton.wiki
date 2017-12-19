@@ -34,7 +34,7 @@ List the things that we want to do after the end of the semester during the code
     * Fix anything that is not in the 'peloton' namespace [Priyatham]
     * Add 'common' namespace.
     * Add namespaces for sub-directories.
-    * Add cheesey check for checking this in the formatter. [Marcel]
+    * ~~Add cheesey check for checking this in the formatter. [Marcel]~~
     * Make a website that shows pictures of the person that wrote bad code. [Allison]
 * Rename 'Transaction' to 'TransactionContext' [Siva]
 * Audit the list of directories and see whether to put some directories inside of each other. Here some possible things to move: [Priyatham]
