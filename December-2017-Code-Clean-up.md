@@ -3,9 +3,9 @@ List the things that we want to do after the end of the semester during the code
 ## Things we can do now
 * Make everything `enum class` [Andy]
 * Network Layer clean-up [Tianyu, Tianyi] 
-* Unify logging thread pool and worker thread pool [Tianyi]
-* Remove redundant `Transaction` pointer argument for compiled plans; can be obtained from provided `ExecutorContext` argument [Pooja]
+* Unify logging thread pool and worker thread pool [Tianyu]
 * Redesign thread pool class and eliminate one of the two different classes in the code base now [Tianyu]
+* Remove redundant `Transaction` pointer argument for compiled plans; can be obtained from provided `ExecutorContext` argument [Pooja]
 * Figure out what we want to do about settings/settings.cpp [Rohit]
 * ~~Remove this LOG_DEBUG line : https://github.com/cmu-db/peloton/blob/ffeb0819fc032d2444bd933563cf4ebbeb138ba1/test/executor/copy_test.cpp#L91 [Rohit]~~
 * Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Pervaze]
@@ -25,7 +25,7 @@ List the things that we want to do after the end of the semester during the code
 * Make sure that we don't call printf/cout anywhere. Check the source validator script to remove whitelist entries. [Kazuhiro]
    * Change Bw-Tree to not use their own printf. Switch that.
 * Audit test case output to reduce the number lines printed. NumericValue::MathTest is the biggest offender. [Haoxiang]
-* Finally add stack traces when we through an exception. [Mengran]
+* Finally add stack traces when we throw an exception. [Mengran]
 * Check whether triggers are still working and whether they can invoke the new UDFs. [Lin]
 * Make sure the default size of the LockFreeArray is not 1million. Check uses of this class. Decide whether to get rid of it and replace it with... some other concurrent data structure?
     * Run massif, figure out where we are wasting heap space [Rohit]
@@ -59,8 +59,8 @@ List the things that we want to do after the end of the semester during the code
 * Confirm and remove the unused [ClearGarbage](https://github.com/cmu-db/peloton/blob/master/src/gc/transaction_level_gc_manager.cpp#L264) function in GCManager to avoid confusion. We should also add more comments/documents to garbage collection if possible. [Lin]
 * Change build system to create `libpg_query` in build folder (instead of thirdparty) (https://github.com/cmu-db/peloton/issues/809#issuecomment-348318817) [Marcel]
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
-* Add comment to explain `StatementResult`. [Pooja]
-* Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]
+* ~~Add comment to explain `StatementResult`. [Pooja]~~
+* ~~Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]~~
 
 ## Longer Term Things:
 * Make all public data members private [Everyone]
