@@ -38,7 +38,8 @@ List the things that we want to do after the end of the semester during the code
     * Figure out how to automatically enforce this.
     * Add pre-commit hook to make sure that we have the proper doxygen tags for all functions. [Aaron]
 * Specify where is each template being used in cuckoo_map.cpp. (https://github.com/cmu-db/peloton/blob/0f3ba1cb4f800580c699111b415d7fb05846e334/src/container/cuckoo_map.cpp#L91) [Tianyi]
-* Make the read-write set thread-safe? Can we just use the cuckoo hash map for this? [Joy]
+* Make the read-write set thread-safe? Can we just use the cuckoo hash map for this? [Pooja]
+    * I think we're doing something stupid with copying tuples before hand it off the garbage collector??? Ask Tony to remind us what this was originally about...
 * ~~Confirm and remove the unused [ClearGarbage](https://github.com/cmu-db/peloton/blob/master/src/gc/transaction_level_gc_manager.cpp#L264) function in GCManager to avoid confusion. We should also add more comments/documents to garbage collection if possible. [Lin]~~
 * Change build system to create `libpg_query` in build folder (instead of thirdparty) (https://github.com/cmu-db/peloton/issues/809#issuecomment-348318817) [Marcel]
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
