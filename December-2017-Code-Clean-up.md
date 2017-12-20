@@ -44,7 +44,6 @@ List the things that we want to do after the end of the semester during the code
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
 * ~~Add comment to explain `StatementResult`. [Pooja]~~
 * ~~Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]~~
-
 * [added on Dec/19] Cleanup TrafficCop (remove some dead code, format, etc.) [Zhixun]
 
 ## TODO After Dec 25th
@@ -66,13 +65,13 @@ List the things that we want to do after the end of the semester during the code
     * 'src/gc' -> 'src/storage/gc'
     * 'src/trigger' + 'src/expression' + 'src/function' into 'src/type' or 'src/sql' or 'src/query' ????
     * 'src/binder' + 'src/parser' + 'src/optimizer'  into 'src/planner'. Current files in 'src/planner' to 'src/planner/plan'
+* Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Pervaze]
 
 ## Longer Term Things:
 * Make all public data members private [Everyone]
 * Remove hacky "# of threads + 3" [Rohit]
 * Add support for Array [Aaron]
 * Audit the number of time that we copy the query result. [Prashasthi]
-* Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Pervaze]
 
 ## Things that are harder that we will do later:
 * Introduce better Java testing for script/jdbc (maybe JUnit) [Tianyu]
