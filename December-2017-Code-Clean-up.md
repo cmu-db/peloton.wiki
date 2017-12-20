@@ -8,7 +8,6 @@ List the things that we want to do after the end of the semester during the code
 * ~~Remove redundant `Transaction` pointer argument for compiled plans; can be obtained from provided `ExecutorContext` argument [Pooja]~~
 * ~~Figure out what we want to do about settings/settings.cpp [Rohit]~~
 * ~~Remove this LOG_DEBUG line : https://github.com/cmu-db/peloton/blob/ffeb0819fc032d2444bd933563cf4ebbeb138ba1/test/executor/copy_test.cpp#L91 [Rohit]~~
-* Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Pervaze]
 * Make all public data members private
    * Planner [Bowei]
    * Networking [Team T]
@@ -73,6 +72,7 @@ List the things that we want to do after the end of the semester during the code
 * Remove hacky "# of threads + 3" [Rohit]
 * Add support for Array [Aaron]
 * Audit the number of time that we copy the query result. [Prashasthi]
+* Remove unused `runtime_keys` vector from `IndexScanDesc` [here](https://github.com/cmu-db/peloton/blob/master/src/include/planner/index_scan_plan.h#L96) [Pervaze]
 
 ## Things that are harder that we will do later:
 * Introduce better Java testing for script/jdbc (maybe JUnit) [Tianyu]
