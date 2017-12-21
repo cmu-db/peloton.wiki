@@ -46,7 +46,8 @@ List the things that we want to do after the end of the semester during the code
 * ~~Add comment to explain `StatementResult`. [Pooja]~~
 * ~~Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]~~
 * [added on Dec/19] Cleanup TrafficCop (remove some dead code, format, etc.) [Zhixun]
-* Fix EXPECT_EQ(false, ...) to EXPECT_FALSE(...) [Pooja]
+* ~~Fix EXPECT_EQ(false, ...) to EXPECT_FALSE(...) [Pooja]~~
+* Audit the tests which have been commented out and stop the offenders from graduating [Andy]
 
 ## TODO After Dec 25th
 * [added on Dec/19] Add an underscore after each member variable name, e.g. `src/include/storage/tile_group.h` [Proposed by Tony]
