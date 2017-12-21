@@ -45,7 +45,7 @@ List the things that we want to do after the end of the semester during the code
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
 * ~~Add comment to explain `StatementResult`. [Pooja]~~
 * ~~Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]~~
-* [added on Dec/19] Cleanup TrafficCop (remove some dead code, format, etc.) [Zhixun]
+* ~~[added on Dec/19] Cleanup TrafficCop (remove some dead code, format, etc.) [Zhixun]~~
 * ~~Fix EXPECT_EQ(false, ...) to EXPECT_FALSE(...) [Pooja]~~
 * Audit the tests which have been commented out and stop the offenders from graduating [Andy]
 
