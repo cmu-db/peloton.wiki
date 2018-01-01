@@ -17,13 +17,13 @@ If you are a student a CMU that is working with our research group, then please 
 
 ## Development Environment
 
-1. If you are not using Linux on your laptop, then you need to follow <a href="https://github.com/cmu-db/peloton/wiki/Installation#osxwindows-quick-setup">these instructions</a> to setup a Vagrant VM on your local machine.
+We currently support development of Peloton on both Linux and <a href="https://github.com/cmu-db/peloton/wiki/Develop-and-Debug-with-CLion-on-macOS">Mac OSX</a>. If you are not using either of these, then you need to follow <a href="https://github.com/cmu-db/peloton/wiki/Installation#osxwindows-quick-setup">these instructions</a> to setup a Vagrant VM on your local machine.
 
-2. Fork the Peloton repository into your personal repo. You will do all your development in this fork and submit <a href="https://github.com/cmu-db/peloton/pulls">pull requests</a> to the master branch.
+1. Fork the Peloton repository into your personal repo. You will do all your development in this fork and submit <a href="https://github.com/cmu-db/peloton/pulls">pull requests</a> to the master branch.
 
-3. Install the Peloton <a href="https://github.com/cmu-db/peloton/tree/master/script/git-hooks">pre-commit hook</a> to run automatic validation before every commit. 
+2. Install the Peloton <a href="https://github.com/cmu-db/peloton/tree/master/script/git-hooks">pre-commit hook</a> to run automatic validation before every commit. 
 
-4. Install the <a href="https://github.com/cmu-db/peloton/wiki/Installation#ubuntu-quick-setup">required packages</a> for the system.
+3. Install the <a href="https://github.com/cmu-db/peloton/wiki/Installation#ubuntu-quick-setup">required packages</a> for the system.
 
 ## Running the System
 
