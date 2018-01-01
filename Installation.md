@@ -138,7 +138,6 @@ Build and install Peloton
 
 ```sh
 make -j4
-make install
 ```
 
 Update paths in `.bashrc` or `.zshrc` or your favorite shell's startup file :
