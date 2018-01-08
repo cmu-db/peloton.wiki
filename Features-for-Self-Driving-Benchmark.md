@@ -19,6 +19,7 @@ More important:
 * ~~TRIM (done)~~
 * CONCAT
 * CAST( AS CHAR), :: in Postgres (who knows what's the status on this?)
+* CURRENT_DATE
 
 Less important:
 * ABS (pervaze)
