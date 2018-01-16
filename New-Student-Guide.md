@@ -54,5 +54,5 @@ python formatter.py --help
 
 `EXAMPLE:`
 ```Shell
-python formatter.py -c -d ../../src/
+python formatter.py -c ../../src/file/to/format.cpp
 ```
