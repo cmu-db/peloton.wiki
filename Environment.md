@@ -27,7 +27,7 @@ Here's a list of C++11 features that you might want to make use of:
 
 ## Comments, Formatting, and Libraries
 
-Please **comment** your code. Comment all the class definitions, non-trivial member functions and variables, and all the steps in your algorithms. [Here's](https://github.com/cmu-db/peloton/blob/master/src/backend/storage/tile.h) an example.  
+Please **comment** your code. Comment all the class definitions, non-trivial member functions and variables, and all the steps in your algorithms. [Here's](https://github.com/cmu-db/peloton/blob/master/src/include/storage/tile.h) an example.  
 
 We follow the [Google C++ style guide](https://google.github.io/styleguide/cppguide.html). As they mention in that guide, these rules exist to keep the code base manageable while still allowing coders to use C++ language features productively.
 Make sure that you follow the [naming rules](https://google.github.io/styleguide/cppguide.html#General_Naming_Rules). For instance, use `class UpperCaseCamelCase` for type names, `int lower_case_with_underscores` for variable/method/function names.
@@ -85,7 +85,7 @@ It is a good habit to make sure that Peloton passes all the memchecked unit test
 
 Unit tests are critical for ensuring the correct functionality of your modules and reduce time spent on debugging. It can help prevent regressions. We use `googletest`, a nice unit-testing framework for C++ projects. 
 
-We encourage you to write unit test cases for each class/algorithm that you have added or modified. For instance, look at this [test suite](https://github.com/cmu-db/peloton/blob/master/tests/storage/tuple_test.cpp) for testing the functionality of tuples. Try to come up with test cases that make sure that the module exhibits the desired behavior. Some developers even suggest writing the unit tests before implementing the code. Make sure that you include corner cases, and try to find off-by-one errors.
+We encourage you to write unit test cases for each class/algorithm that you have added or modified. For instance, look at this [test suite](https://github.com/cmu-db/peloton/blob/master/test/storage/tuple_test.cpp) for testing the functionality of tuples. Try to come up with test cases that make sure that the module exhibits the desired behavior. Some developers even suggest writing the unit tests before implementing the code. Make sure that you include corner cases, and try to find off-by-one errors.
 
 `gcov` is a code coverage analysis tool that tells us how much of the code base is covered by the unit tests. We have already integrated it in our build system.
 
