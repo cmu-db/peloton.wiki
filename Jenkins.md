@@ -22,3 +22,9 @@ As of [a70c7d4](https://github.com/cmu-db/peloton/commit/a70c7d4cd295243bf7b326b
             * **Strategy**: Merging the pull request with the current target branch revision
 
 4. Click "**Save**" at the bottom of the page.
+
+## Preparing Docker images to run as Jenkins workers
+The following steps (required, unless specified otherwise) describe the preparation required since the default containers from the Docker hub are so minimal:
+1. pull and run an image of the type you want to configure, e.g., `docker run -it ubuntu:xenial`
+1. install any prerequisite packages that are needed for `script/installation/packages.sh` to run, e.g.```apt-get -qq update && apt-get -qq -y --no-install-recommends install python-dev lsb-release sudo```
+1. add a user and group `jenkins` and grant all `sudo` privileges
