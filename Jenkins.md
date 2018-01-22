@@ -2,7 +2,7 @@ As of [a70c7d4](https://github.com/cmu-db/peloton/commit/a70c7d4cd295243bf7b326b
 
 1. Login to your GitHub account and then use it to login to the Jenkins server.
 
-1. From the [Blue Ocean interface](http://jenkins.db.cs.cmu.edu:8080/blue/organizations/jenkins), select "**New Pipeline**" in the upper right corner.
+1. Select [New Pipeline](http://jenkins.db.cs.cmu.edu:8080/blue/organizations/jenkins/create-pipeline) in the Blue Ocean interface and answer the following:
 
    1. Select "**GitHub**" for "Where do you store your code?"
 
