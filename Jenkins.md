@@ -24,7 +24,28 @@ As of [a70c7d4](https://github.com/cmu-db/peloton/commit/a70c7d4cd295243bf7b326b
 4. Click "**Save**" at the bottom of the page.
 
 ## Preparing Docker images to run as Jenkins workers
-The following steps (required, unless specified otherwise) describe the preparation required since the default containers from the Docker hub are so minimal:
-1. pull and run an image of the type you want to configure, e.g., `docker run -it ubuntu:xenial`
-1. install any prerequisite packages that are needed for `script/installation/packages.sh` to run, e.g.```apt-get -qq update && apt-get -qq -y --no-install-recommends install python-dev lsb-release sudo```
+The following steps (required, unless specified otherwise) describe the preparation required to use images from the Docker hub as build workers since the default images from are so minimal:
+
+1. pull and run an image of the type you want to configure, e.g.,
+   ```
+   docker run -it ubuntu:xenial
+   ```
+1. install any prerequisite packages that are needed for `script/installation/packages.sh` to run, e.g.
+   ```
+   apt-get -qq update && apt-get -qq -y --no-install-recommends install python-dev lsb-release sudo
+   ```
+   Some trial and error might be required to determine this list of prerequisites for a particular platform.
 1. add a user and group `jenkins` and grant all `sudo` privileges
+   ```
+   groupadd -g 115 jenkins && useradd -u 106 -g 115 -c jenkins jenkins && echo 'jenkins ALL=(ALL)       NOPASSWD: ALL' > /etc/sudoers.d/jenkins
+   ```
+   **NOTE: the numbers specified above must exactly match the actual uid and gid of the jenkins user on the server system in order for the Docker containers to work when invoked from Jenkins**
+1. *(optional)* prepopulate the image with prerequisite software packages from `packages.sh` do avoid delays fetching software or errors from unavailability of mirrors.  This can be accomplished by either cut and pasting the appropriate sections from `packages.sh` or simply creating a copy of that script in the container and running it there.  The latter option has the benefit of revealing problems before Jenkins attempts to run the script in a real build.
+1. *(optional)* clean up any residual package files to save a little on disk space, e.g.,
+   ```
+   apt-get clean
+   ```
+1. exit the container and save your work, e.g.,
+   ```
+   docker commit *whatever_instance_name* ubuntu:xenial
+   ```
