@@ -21,5 +21,5 @@ Set up gdb environment by copying these lines into `~\.gdbinit`:
 ## Useful Links
 
 * [Starting Postgres under GDB](https://wiki.postgresql.org/wiki/Getting_a_stack_trace_of_a_running_PostgreSQL_backend_on_Linux/BSD#Starting_Postgres_under_GDB)
-* [Tips and tricks from an open-source developer](http://michael.otacoo.com/manuals/postgresql/)
+* [Tips and tricks from an open-source developer](https://web.archive.org/web/20160827065733/http://michael.otacoo.com/manuals/postgresql/)
 * [Compilation of useful links](https://github.com/ty4z2008/Qix/blob/master/pg.md)
