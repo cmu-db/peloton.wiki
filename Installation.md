@@ -105,7 +105,7 @@ Enter the `build` directory and run `cmake`:
 	```sh
 	mkdir -p build
 	cd build
-	cmake -DCMAKE_BUILD_TYPE=Release -DUSE_SANITIZER=Address ..
+	cmake -DCMAKE_BUILD_TYPE=Release ..
 	```
 
 * Vagrant VirtualBox VM:
@@ -115,13 +115,13 @@ Enter the `build` directory and run `cmake`:
 	```sh
 	mkdir -p ~/build
 	cd ~/build
-	cmake -DCMAKE_BUILD_TYPE=Release -DUSE_SANITIZER=Address /peloton
+	cmake -DCMAKE_BUILD_TYPE=Release /peloton
 	```
 
 If your system reports error then please try the following alternative instead (it is caused by code coverage not being supported under release mode):
 
 ```sh
-cmake -DCMAKE_BUILD_TYPE=Release -DUSE_SANITIZER=Address -DCOVERALLS=False ..
+cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALLS=False ..
 ```
 
 If your system can not find llvm under macOS, please try with following:
@@ -130,11 +130,7 @@ If your system can not find llvm under macOS, please try with following:
 cmake -DCMAKE_PREFIX_PATH=`llvm-config-3.7 --prefix` -DUSE_SANITIZER=Address ..
 ```
 
-For building a debug mode binary, please run the following command:
-
-```sh
-cmake -DCMAKE_BUILD_TYPE=Debug -DUSE_SANITIZER=Address .. 
-```
+If you are a developer, please refer to the [Developer Build](https://github.com/cmu-db/peloton/wiki/Developer-Build) section.
 
 Build and install Peloton
 
