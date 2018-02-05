@@ -1,8 +1,9 @@
 ### Build and Run ALL Unit Test Cases
 
-By default, all the test cases are first built and then run under [Valgrind](https://github.com/cmu-db/peloton/wiki/Valgrind). To build and run all the unit test cases :
+By default, all the test cases are first built and then run using [AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer). To build and run the tests:
 
 ```Shell
+cmake -DCMAKE_BUILD_TYPE=Debug -DUSE_SANITIZER=Address ..
 make check
 ```
 
@@ -11,6 +12,7 @@ make check
 If your machine has more than `8 GB` DRAM and `4 physical cores`, you can increase the [concurrency settings](https://www.gnu.org/software/make/manual/html_node/Parallel.html) of make.
 
 ```Shell
+cmake -DCMAKE_BUILD_TYPE=Debug -DUSE_SANITIZER=Address ..
 make check -j4
 ```
 
