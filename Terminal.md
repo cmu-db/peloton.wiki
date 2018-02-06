@@ -8,7 +8,7 @@ Launch the peloton binary (which should be accessible on your PATH)
 ```
 peloton
 ```
-The default port number is 15721. You could also launch Peloton on a custom port as follows
+The default port number is **15721**. You could also launch Peloton on a custom port as follows
 
 ```
 peloton -port 5432
@@ -21,7 +21,7 @@ PSQL is the standard PostgreSQL client. Peloton has been tested to work with psq
 To connect PSQL to Peloton as the user "postgres", run
 
 ```
-psql "sslmode=disable" -U postgres -h localhost -p 15721
+psql "sslmode=disable" -U postgres -p 15721
 ```
 
 If Peloton is running on non-default host or port, run
