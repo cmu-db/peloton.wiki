@@ -21,7 +21,7 @@ PSQL is the standard PostgreSQL client. Peloton has been tested to work with psq
 To connect PSQL to Peloton as the user "postgres", run
 
 ```
-psql "sslmode=disable" -U postgres
+psql "sslmode=disable" -U postgres -h localhost -p 15721
 ```
 
 If Peloton is running on non-default host or port, run
