@@ -1,20 +1,21 @@
 ### Build and Run ALL Unit Test Cases
 
-By default, all the test cases are first built and then run using [AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer). To build and run the tests:
+Peloton uses [AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) to detect memory errors including leaks. It's faster and more lightweight to execute than Valgrind, and is enabled on our automated testing infrastructure (i.e., [TravisCI](https://travis-ci.org/cmu-db/peloton/) and [Jenkins](http://jenkins.db.cs.cmu.edu:8080/blue/organizations/jenkins/peloton/activity)). If you are planning to contribute to Peloton, it is highly recommended to enable AddressSanitizer locally.
+
+To build and run **all** tests:
 
 ```Shell
 cmake -DCMAKE_BUILD_TYPE=Debug -DUSE_SANITIZER=Address ..
-make check
+make -j4 check
 ```
 
-**PARALLEL MAKE** 
-
-If your machine has more than `8 GB` DRAM and `4 physical cores`, you can increase the [concurrency settings](https://www.gnu.org/software/make/manual/html_node/Parallel.html) of make.
+If you are on macOS, you may need to disable container overflow checks due to false positives like so:
 
 ```Shell
-cmake -DCMAKE_BUILD_TYPE=Debug -DUSE_SANITIZER=Address ..
-make check -j4
+ASAN_OPTIONS=detect_container_overflow=0 make -j4 check
 ```
+
+The above commands perform parallel build and test. You can control the degree of parallelism by changing the value of the `-j` parameter with the number of cores you have.  
 
 ### Build and Run INDIVIDUAL Unit Test Case
 
@@ -45,7 +46,10 @@ Refer to the README in the `test` subfolder: https://github.com/cmu-db/peloton/b
 
 ### Valgrind Command
 
-***ADVANCED:*** Here's the `valgrind` command to run an individual test (once it has already been built) :
+***ADVANCED:*** 
+It is also possible to run tests using Valgrind. In order to do so, you **must** recompile Peloton and tests without address sanitization. AddressSanitizer and Valgrind are not compatible!
+
+Here's the `valgrind` command to run an individual test (once it has already been built) :
 
 ```Shell
 valgrind "--trace-children=yes" "--leak-check=full" "--track-origins=yes" "--soname-synonyms=somalloc=*jemalloc*" "--error-exitcode=1" "--suppressions=/$LOCATION_OF_PELOTON_SOURCE_DIR/third_party/valgrind/valgrind.supp /$LOCATION_OF_PELOTON_BUILD_DIR/test/$TEST_NAME
