@@ -145,7 +145,7 @@ export PATH=$(BUILD_DIR)/bin:$PATH
 export LD_LIBRARY_PATH=$(BUILD_DIR)/lib:$LD_LIBRARY_PATH
 ```
 
-## Support SSL connection
+## Enable SSL connection
 By default, the SSL is disabled. You can enable SSL by running the scripts to generate certificates and keys. 
 
 ```sh
