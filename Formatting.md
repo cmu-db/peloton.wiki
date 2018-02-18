@@ -1,8 +1,14 @@
 ## Formatting
-The python script `format.py` is useful for managing header comments and formatting.
+The source code tree includes a script ([script/formatting/formatter.py](/cmu-db/peloton/blob/master/script/formatting/formatter.py)) that helps with managing header comments and formatting.
 You can format a single file, all files in a directory, or all files in a pre-specified directory. 
 The script internally uses `clang-format`. You can format the source code in accordance with the style configuration file.
-Check out the `help` menu for available options.
+
+**Example: Update the header on a single file**
+```bash
+./script/formatting/formatter.py --update src/include/threadpool/worker_pool.h
+```
+
+Use the `--help` option to see all the available parameters.
 
 ## File Description Headers
 You can add or strip headers either to/from a specific file, or all files in a specific directory, or all the files in a pre-specified directory.
