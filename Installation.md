@@ -138,15 +138,14 @@ Build and install Peloton
 make -j4
 ```
 
-Update paths in `.bashrc` or `.zshrc` or your favorite shell's startup file :
+If you want peloton to be in your path, update paths in `.bashrc` or `.zshrc` or your favorite shell's startup file :
 
 ```sh
 export PATH=$(BUILD_DIR)/bin:$PATH
-export LD_LIBRARY_PATH=$(BUILD_DIR)/lib:$LD_LIBRARY_PATH
 ```
 
 ## Enable SSL connection
-By default, the SSL is disabled. You can enable SSL by running the scripts to generate certificates and keys. 
+By default, SSL is disabled. You can enable SSL by running the scripts to generate certificates and keys. 
 
 ```sh
 cd script/installation/
