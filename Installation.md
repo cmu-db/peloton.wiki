@@ -1,11 +1,13 @@
 ## Supported Platforms
 
-Peloton is maintained on the following platforms. Please note that it will not compile on 32-bit systems.
+Peloton is maintained on the following platforms:
 
 * Ubuntu Linux 14.04+ (64-bit)
 * Ubuntu Linux 16.04+ (64-bit)
 * Fedora Linux 27 (64-bit)
 * MacOS 10.12+ (64-bit)
+
+A 64-bit processor with SSE4.2 support is required.
 
 ## Linux Quick Setup
 
