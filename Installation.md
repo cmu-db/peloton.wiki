@@ -5,7 +5,7 @@ Peloton is maintained on the following platforms:
 * Ubuntu Linux 14.04+ (64-bit)
 * Ubuntu Linux 16.04+ (64-bit)
 * Fedora Linux 27 (64-bit)
-* MacOS 10.12+ (64-bit)
+* macOS 10.12+ (64-bit)
 
 A 64-bit processor with SSE4.2 support is required.
 
@@ -26,9 +26,9 @@ A 64-bit processor with SSE4.2 support is required.
 
 3. Now, go to the [Build Peloton](https://github.com/cmu-db/peloton/wiki/Installation#build-peloton) step.
 
-## OSX Quick Setup
+## macOS Quick Setup
 
-1. Xcode: Update your Xcode to 8.x, check out [here](https://developer.apple.com/download/more/?q=xcode). Peloton will not compile on newer versions of Xcode.
+1. Command Line Tools: Download the latest non-beta Command Line Tools for your system from [Apple](https://developer.apple.com/download/more/?q=command%20line) (login required).
 
 2. Clone Peloton repo
 
@@ -99,7 +99,7 @@ A 64-bit processor with SSE4.2 support is required.
 
 ## Build Peloton
 
-Before building `peloton`, make sure that you have installed all its software dependencies by following the instructions given above in `Ubuntu Quick Setup` or `OSX/Windows Quick Setup` depending on your machine. 
+Before building `peloton`, make sure that you have installed all its software dependencies by following the instructions given above in `Linux Quick Setup` or `Virtual Machine Quick Setup` depending on your machine. 
 
 Enter the `build` directory and run `cmake`:
 
