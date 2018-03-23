@@ -152,5 +152,5 @@ By default, SSL is disabled. You can enable SSL by running the scripts to genera
 
 ```sh
 cd script/installation/
-bash create_certificates.sh
+sudo bash create_certificates.sh
 ```
