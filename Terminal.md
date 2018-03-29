@@ -18,16 +18,17 @@ peloton -port 5432
 
 PSQL is the standard PostgreSQL client. Peloton has been tested to work with psql version 9.5.4.
 
-To connect PSQL to Peloton running on your localhost as the user "postgres", run
+To connect PSQL to Peloton running on your localhost as the database is "default_database", run
 
 ```
-psql "sslmode=disable" -U postgres -h localhost -p 15721
+psql -U postgres -h localhost -p 15721 default_database
 ```
+The default database is the only database when Peloton initially boots up.
 
-If Peloton is running on non-default host or port, run
+If Peloton is running on non-default host or port or database, run
 
 ```
-psql "sslmode=disable" -U postgres -h <peloton_host> -p <peloton_port>
+psql -h <peloton_host> -p <peloton_port> <database_name>
 ```
 
 The latest versions of PSQL clients use SSL encryption to communicate with Postgres servers. It is necessary to disable this feature as Peloton doesn't support SSL-encypted communication yet.
