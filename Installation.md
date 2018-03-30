@@ -28,7 +28,7 @@ A 64-bit processor with SSE4.2 support is required.
 
 ## macOS Quick Setup
 
-1. Command Line Tools: Download the latest non-beta Command Line Tools for your system from [Apple](https://developer.apple.com/download/more/?q=command%20line) (login required).
+1. Command Line Tools: Download Command Line Tools for your system from [Apple](https://developer.apple.com/download/more/?q=command%20line) (login required). The latest confirmed working version is Command Line Tools for Xcode 9.2. Command Line Tools for Xcode 9.3 manifests [this](https://reviews.llvm.org/D33526) LLVM bug and fails to build Peloton.
 
 2. Clone Peloton repo
 
