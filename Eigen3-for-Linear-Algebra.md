@@ -1,5 +1,5 @@
 ## What is Eigen?
-[Eigen 3](http://eigen.tuxfamily.org/index.php?title=Main_Page) is a lightweight C++ template library for vector and matrix math, a.k.a. linear algebra.
+[Eigen 3](http://eigen.tuxfamily.org/index.php?title=Main_Page) is a lightweight C++ template library for vector and matrix math, a.k.a. linear algebra. For those coming in from the Python world, think of it as the [numpy](http://www.numpy.org/) for C++. This would be useful for any kind of production-level scientific computing required within Peloton.
 
 ## Why Eigen?
 There are a number of linear algebra libraries available for C++. Of all of them, [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page) and [Armadillo](http://arma.sourceforge.net/) are the most popular with a good community and active development. In fact both these libraries are also used in popular C++ ML libraries([Shogun](http://www.shogun-toolbox.org/) uses Eigen and [mlpack](https://www.mlpack.org/) uses Armadillo.) Below is a comparison between the two in an attempt to summarize why we chose Eigen finally.
