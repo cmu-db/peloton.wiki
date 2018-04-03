@@ -6,7 +6,7 @@ Peloton is maintained on the following platforms:
 * Ubuntu Linux 16.04+ (64-bit)
 * macOS 10.12+ (64-bit)
 
-A 64-bit processor with SSE4.2 support is required.
+A 64-bit processor with SSE4.2 support is required. Support for Fedora was dropped because of missing official support for Tensorflow.
 
 ## Linux Quick Setup
 
