@@ -58,7 +58,7 @@ List the things that we want to do after the end of the semester during the code
     * ~~Add cheesey check for checking this in the formatter. [Marcel]~~
     * Make a website that shows pictures of the person that wrote bad code. [Allison]
 * Audit the list of directories and see whether to put some directories inside of each other. Here some possible things to move: [Priyatham]
-    * 'src/container' -> 'src/common/container'
+    * ~~'src/container' -> 'src/common/container'~~
     * 'src/util' -> 'src/common/util'
     * 'src/threadpool' -> 'src/common/threadpool'
     * 'src/statistics' -> 'src/storage/statistics'
