@@ -41,7 +41,7 @@ List the things that we want to do after the end of the semester during the code
 * Make the read-write set thread-safe? Can we just use the cuckoo hash map for this? [Pooja]
     * I think we're doing something stupid with copying tuples before hand it off the garbage collector??? Ask Tony to remind us what this was originally about...
 * ~~Confirm and remove the unused [ClearGarbage](https://github.com/cmu-db/peloton/blob/master/src/gc/transaction_level_gc_manager.cpp#L264) function in GCManager to avoid confusion. We should also add more comments/documents to garbage collection if possible. [Lin]~~
-* Change build system to create `libpg_query` in build folder (instead of thirdparty) (https://github.com/cmu-db/peloton/issues/809#issuecomment-348318817) [Marcel]
+* ~~Change build system to create `libpg_query` in build folder (instead of thirdparty) (https://github.com/cmu-db/peloton/issues/809#issuecomment-348318817) [Marcel]~~
 * Complete the refactoring of the optimizer's infrastructure and add thorough documentation for the optimizer[Bowei]
 * ~~Add comment to explain `StatementResult`. [Pooja]~~
 * ~~Fix `ContainerTuple::GetInfo()` to print stringified tuple instead of `FIXME`. [Prashanth]~~
