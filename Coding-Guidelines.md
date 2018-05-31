@@ -14,7 +14,7 @@ These are general rules for development in the system. As of 2018, we do not fol
                              concurrency::TransactionContext *txn);
    ```
 
-2. Never use default values for function arguments. This prevents unexpected behavior.
+2. Never use default values for function arguments. This prevents unexpected behavior and invalid invocations.
 
    **Good Example**
    ```c++
@@ -25,3 +25,5 @@ These are general rules for development in the system. As of 2018, we do not fol
    ```c++
    void MyFunc(int arg1, int arg2 = 1234);
    ```
+
+3. The order of catalog arguments to a function should go in the order of the catalog hierarchy
