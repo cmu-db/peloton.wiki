@@ -7,6 +7,7 @@
 * [Terminal/Usage](https://github.com/cmu-db/peloton/wiki/Terminal)
 
 ### Development
+* [Coding Guidelines](https://github.com/cmu-db/peloton/wiki/Coding-Guidelines)
 * [Environment](https://github.com/cmu-db/peloton/wiki/Environment)
 * [Testing](https://github.com/cmu-db/peloton/wiki/Testing)
 * [Developer Build](https://github.com/cmu-db/peloton/wiki/Developer-Build)
