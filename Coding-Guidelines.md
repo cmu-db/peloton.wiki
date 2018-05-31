@@ -13,3 +13,15 @@ These are general rules for development in the system. As of 2018, we do not fol
    ResultType CreateDatabase(const std::string &database_name,
                              concurrency::TransactionContext *txn);
    ```
+
+2. Never use default values for function arguments. This prevents unexpected behavior.
+
+   **Good Example**
+   ```c++
+   void MyFunc(int arg1, int arg2);
+   ```
+   
+   **Bad Example**
+   ```c++
+   void MyFunc(int arg1, int arg2 = 1234);
+   ```
