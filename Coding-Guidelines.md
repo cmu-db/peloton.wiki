@@ -26,4 +26,18 @@ These are general rules for development in the system. As of 2018, we do not fol
    void MyFunc(int arg1, int arg2 = 1234);
    ```
 
-3. The order of catalog arguments to a function should go in the order of the catalog hierarchy
+3. The order of catalog arguments to a function should go in the order of the catalog hierarchy (Database→Schema→Table→Index). Furthermore, you should **not** mix names with oids in arguments.
+   
+   **Good Example**
+   ```c++
+   void DoSomethingInCatalog(oid_t database_oid,
+                             oid_t schema_oid,
+                             oid_t table_oid);
+   ```
+   
+   **Bad Example**
+   ```c++
+   void DoSomethingInCatalog(oid_t database_oid,
+                             std::string table_name,
+                             oid_t schema_oid);
+   ```
