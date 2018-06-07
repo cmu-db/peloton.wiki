@@ -94,12 +94,12 @@ During execution of the benchmark, the field YCSB_KEY INT PRIMARY KEY will resul
 The DDLs used during execution of the benchmark are taken from the build tree. You MUST clean and rebuild, otherwise the modification of the DDL in the source tree will NOT be used at runtime.
 
 ### Running and collecting traces
-* Start Peloton (from the bin directory). This starts it with data
+1. Start Peloton (from the bin directory). This starts it with data
    collection disabled.
-
+```
    valgrind --tool=callgrind --trace-children=yes --instr-atstart=no ./peloton
-
-* Now run the oltbench loading phase from the oltpbench directory,
+```
+2. Now run the oltbench loading phase from the oltpbench directory,
    in the following style:
 ```
   ./oltpbenchmark -b ycsb -c <path to your ycsb_config.xml> --histograms
@@ -112,16 +112,16 @@ Actual invocation e.g.
   ./oltpbenchmark -b ycsb -c ../../oltp_configs/ycsb_config.xml --histograms
      --create=true --load=true -s 5  -o ycsb_output
 ```
-* Once the loading is complete, turn on data collection
+3. Once the loading is complete, turn on data collection
     callgrind_control -i on
 
-* Now run the execution phase of the benchmark. Again, substituting
+4. Now run the execution phase of the benchmark. Again, substituting
    the path to your config file:
 
    ./oltpbenchmark -b ycsb -c ../../oltp_configs/ycsb_config.xml \
    --histograms --execute=true -s 5  -o ycsb_output
 
-* Now terminate Peloton.
+5. Now terminate Peloton.
    ps axww|grep peloton and identify the pid of valgrind / peloton process
 
    kill -TERM <pid>
