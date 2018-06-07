@@ -105,25 +105,26 @@ The DDLs used during execution of the benchmark are taken from the build tree. Y
   ./oltpbenchmark -b ycsb -c <path to your ycsb_config.xml> --histograms
      --create=true --load=true -s 5  -o ycsb_output
 ```
-Adjust your oltpbenchmark arguments as desired. For instance, you may not need --histograms.
+Adjust your oltpbenchmark arguments as desired. For instance, you may not need `--histograms`.
 
 Actual invocation e.g.
 ```
   ./oltpbenchmark -b ycsb -c ../../oltp_configs/ycsb_config.xml --histograms
      --create=true --load=true -s 5  -o ycsb_output
 ```
-3. Once the loading is complete, turn on data collection
+3. Once the loading is complete, turn on data collection:
+```
     callgrind_control -i on
-
+```
 4. Now run the execution phase of the benchmark. Again, substituting
    the path to your config file:
-
+```
    ./oltpbenchmark -b ycsb -c ../../oltp_configs/ycsb_config.xml \
    --histograms --execute=true -s 5  -o ycsb_output
-
+```
 5. Now terminate Peloton.
-   ps axww|grep peloton and identify the pid of valgrind / peloton process
-
+   Issue `ps axww|grep peloton` and identify the pid of the Valgrind/Peloton process
+```
    kill -TERM <pid>
-
+```
 You should now have a callgrind output file in the peloton bin directory.
