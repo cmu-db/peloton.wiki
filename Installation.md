@@ -4,11 +4,12 @@ Peloton is maintained on the following platforms:
 
 * Ubuntu Linux 14.04+ (64-bit)
 * Ubuntu Linux 16.04+ (64-bit)
+* Ubuntu Linux 18.04+ (64-bit)
 * macOS 10.12+ (64-bit)
 
 A 64-bit processor with SSE4.2 support is required. Support for Fedora was dropped because of missing official support for Tensorflow.
 
-## Linux Quick Setup
+## Ubuntu Quick Setup
 
 1. Clone Peloton repo
 
@@ -47,13 +48,8 @@ A 64-bit processor with SSE4.2 support is required. Support for Fedora was dropp
     sudo chown -R $(whoami) /usr/local/Cellar
     ```
 
-4. Enter the `build` directory and run `cmake`:
 
-    ```sh
-    mkdir -p build
-    cd build
-    export LLVM_DIR=/usr/local/Cellar/llvm@3.7/3.7.1/lib/llvm-3.7
-    cmake -DCMAKE_BUILD_TYPE=Release ..
+4. Now, go to the [Build Peloton](https://github.com/cmu-db/peloton/wiki/Installation#build-peloton) step.
 
 ## Virtual Machine Quick Setup
 
@@ -98,7 +94,9 @@ A 64-bit processor with SSE4.2 support is required. Support for Fedora was dropp
 
 ## Build Peloton
 
-Before building `peloton`, make sure that you have installed all its software dependencies by following the instructions given above in `Linux Quick Setup` or `Virtual Machine Quick Setup` depending on your machine. 
+The following instructions are for building Peloton from the command line. If you'd like to use an IDE, please see the [Eclipse](https://github.com/cmu-db/peloton/wiki/Eclipse) and [CLion](https://github.com/cmu-db/peloton/wiki/Develop-and-Debug-with-CLion) pages. 
+
+Before building Peloton, make sure that you have installed all its software dependencies by following the instructions above. 
 
 Enter the `build` directory and run `cmake`:
 
@@ -108,6 +106,22 @@ Enter the `build` directory and run `cmake`:
 	mkdir -p build
 	cd build
 	cmake -DCMAKE_BUILD_TYPE=Release ..
+	```
+
+* macOS:
+
+	```sh
+	mkdir -p build
+	cd build
+	export LLVM_DIR=/usr/local/Cellar/llvm@3.7/3.7.1/lib/llvm-3.7
+	cmake -DCMAKE_BUILD_TYPE=Release ..
+	```
+
+
+	If your system can not find llvm under macOS, please try with following:
+
+	```sh
+	cmake -DCMAKE_PREFIX_PATH=`llvm-config-3.7 --prefix` -DUSE_SANITIZER=Address ..
 	```
 
 * Vagrant VirtualBox VM:
@@ -124,12 +138,6 @@ If your system reports error then please try the following alternative instead (
 
 ```sh
 cmake -DCMAKE_BUILD_TYPE=Release -DCOVERALLS=False ..
-```
-
-If your system can not find llvm under macOS, please try with following:
-
-```sh
-cmake -DCMAKE_PREFIX_PATH=`llvm-config-3.7 --prefix` -DUSE_SANITIZER=Address ..
 ```
 
 If you are a developer, please refer to the [Developer Build](https://github.com/cmu-db/peloton/wiki/Developer-Build) section.
