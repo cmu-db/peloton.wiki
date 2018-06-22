@@ -4,9 +4,9 @@
 # Setup
 * In CLion, select **Check out from Version Control > Git**, clone Peloton repository. Open the project.
 * Go to `CLion > Preferences...` and then `Build, Execution, Deployment > CMake`. Create as many build profiles as you need. We recommend at least the following 3 for developers:
-	* For development: `Build type:` Debug, `CMake options:` -DUSE_SANITIZER=Address, `Build options:` -j 4
-	* For profiling: `Build type:` RelWithDebInfo, `Build options:` -j 4
-	* For benchmarking: `Build type:` Release, `Build options:` -j 4
+	* For development: `Build type: Debug`, `CMake options: -DUSE_SANITIZER=Address`
+	* For profiling: `Build type: RelWithDebInfo`
+	* For benchmarking: `Build type: Release`
 * If you're on macOS and don't want to set them globally, add the following environment variables for each Profile:
 	* `LLVM_DIR=/usr/local/Cellar/llvm@3.7/3.7.1/lib/llvm-3.7`
 	* `ASAN_OPTIONS=detect_container_overflow=0`
