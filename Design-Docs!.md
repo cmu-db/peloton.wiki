@@ -2,7 +2,7 @@
 
 ## Design Docs Are Good
 
-* Please write design docs for a new feature. No, Seriously.
+* Please write design docs for a new feature. No, seriously.
 * This will help others understand what you are doing.
 * This will help you think formally about what you are doing and come up with a better design.
 * This will help your code stand the test of time and not get removed by an angry person not understanding what you did who is refactoring the code base two years later.
