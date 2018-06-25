@@ -1,4 +1,4 @@
-[![Design](https://raw.githubusercontent.com/cmu-db/peloton-design/master/guys-code-this-software-design-done.jpg)]
+![Design](https://raw.githubusercontent.com/cmu-db/peloton-design/master/guys-code-this-software-design-done.jpg)
 
 ## Design Docs Are Good
 
