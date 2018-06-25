@@ -15,6 +15,7 @@
 * [Adding Test Cases](https://github.com/cmu-db/peloton/wiki/Test-Cases)
 * [Formatting](https://github.com/cmu-db/peloton/wiki/Formatting)
 * [Git Guide](https://github.com/cmu-db/peloton/wiki/Git-survival-guide)
+* [Design Docs!](https://github.com/cmu-db/peloton/wiki/Design-Docs!)
 
 ### Development Tools
 * [Eclipse](https://github.com/cmu-db/peloton/wiki/Eclipse)
