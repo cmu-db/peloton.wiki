@@ -1,5 +1,5 @@
 # Requirement
-* CLion: Use CMU student email to get 1-year license to [CLion Professional Edition](https://www.jetbrains.com/student/)
+* CLion: Use CMU student email to get free, renewable 1-year license for [CLion Professional Edition](https://www.jetbrains.com/student/)
 
 # Setup
 * In CLion, select **Check out from Version Control > Git**, clone Peloton repository. Open the project.
