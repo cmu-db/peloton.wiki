@@ -28,7 +28,7 @@ The following steps (required, unless specified otherwise) describe the preparat
 
 1. pull and run an image of the type you want to configure, e.g.,
    ```
-   docker run -it ubuntu:xenial
+   docker run -it --name jenkins-prep ubuntu:xenial
    ```
 1. install any prerequisite packages that are needed for `script/installation/packages.sh` to run, e.g.
    ```
@@ -47,5 +47,5 @@ The following steps (required, unless specified otherwise) describe the preparat
    ```
 1. exit the container and save your work, e.g.,
    ```
-   docker commit *whatever_instance_name* ubuntu:xenial
+   docker commit jenkins-prep ubuntu:xenial
    ```
