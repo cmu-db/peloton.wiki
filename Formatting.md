@@ -8,6 +8,11 @@ The script internally uses `clang-format`. You can format the source code in acc
 ./script/formatting/formatter.py --update src/include/threadpool/worker_pool.h
 ```
 
+**Example: Update all files staged for commit in git**
+```bash
+./script/formatting/formatter.py --update --staged-files
+```
+
 Use the `--help` option to see all the available parameters.
 
 ## File Description Headers
