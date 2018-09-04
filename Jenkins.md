@@ -34,7 +34,7 @@ Our Jenkins environment supports the [Self-Organizing Swarm Modules](https://plu
    ```
    useradd -m -s /bin/bash -c jenkins jenkins && echo 'jenkins ALL=(ALL)       NOPASSWD: ALL' > /etc/sudoers.d/jenkins
    ```
-1. Create a startup entry for the swarm agent script. **NOTE: adjust ${EXECUTORS} and ${LABELS} accordingly**
+1. Create a startup entry for the swarm agent script. **NOTE: adjust EXECUTORS and LABELS accordingly**
    ```
    cat > /etc/systemd/system/jenkins.service << __EOF__
    [Unit]
@@ -45,7 +45,7 @@ Our Jenkins environment supports the [Self-Organizing Swarm Modules](https://plu
    User=jenkins
    Restart=always
    Type=simple
-   ExecStart=/home/jenkins/swarm.sh -executors ${EXECUTORS} -labels "${LABELS}" -disableClientsUniqueId
+   ExecStart=/home/jenkins/swarm.sh -executors EXECUTORS -labels "LABELS" -disableClientsUniqueId
    
    [Install]
    WantedBy=multi-user.target
